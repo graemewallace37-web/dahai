@@ -1,0 +1,45 @@
+{
+  "version": "2.0",
+  "word_count": 12385,
+  "genre_detected": "金手指爽文",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 12,
+    "setup_clues": 3,
+    "character_archetypes": 6,
+    "reusable_structures": 4,
+    "reversal_type": "认知反转"
+  },
+  "title": "心声炸了，金主疯了！",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "心声炸了，金主疯了！",
+    "作者": "麻薯酱",
+    "题材": "纯爱",
+    "子类型": [
+      "先婚后爱",
+      "双男主",
+      "读心术",
+      "甜宠",
+      "搞笑"
+    ],
+    "平台": "番茄小说",
+    "篇幅": "短篇",
+    "总章节数": 26,
+    "中文字数": 12111,
+    "总字符数(去空白)": 17007,
+    "叙事视角": "第一人称（受：贺凌洲）",
+    "核心设定": "金丝雀突然能听到冰山金主的心声",
+    "叙事层": "双层——表层对话 + 深层心声（【】标记）"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

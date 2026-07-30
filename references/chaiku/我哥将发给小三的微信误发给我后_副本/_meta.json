@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 10500,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-20T10:25:54Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 5,
+    "setup_clues": 3,
+    "character_archetypes": 4,
+    "reusable_structures": 4,
+    "reversal_type": "身份反转"
+  },
+  "title": "我哥将发给小三的微信误发给我后",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

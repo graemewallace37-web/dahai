@@ -1,0 +1,185 @@
+{
+  "version": "2.0",
+  "word_count": 10134,
+  "genre_detected": "悬疑",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 6,
+    "hooks": 12,
+    "setup_clues": 11,
+    "character_archetypes": 10,
+    "reusable_structures": 8,
+    "reversal_type": "信息反转"
+  },
+  "title": "深夜自救",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "深夜自救",
+    "author": "猫掌风",
+    "genre": [
+      "现实情感",
+      "现代",
+      "悬疑"
+    ],
+    "platform": "番茄小说",
+    "analysis_date": "2026-07-20",
+    "stats": {
+      "chinese_char_count": 9864,
+      "total_non_whitespace_chars": 11279,
+      "effective_lines": 644,
+      "original_total_lines": 660,
+      "skipped_header_lines": 10,
+      "skipped_footer_lines": 5,
+      "chapters": 19,
+      "chapter_labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "note": "第11节在原作中出现两次（编号重复），实际序号章节18个，有效叙事段19段"
+    },
+    "five_dimension_score": {
+      "suspense": {
+        "score": 9,
+        "max": 10,
+        "comment": "开篇即悬疑，从触觉细节引爆危机，全程高压推进，节奏紧凑"
+      },
+      "character_depth": {
+        "score": 7,
+        "max": 10,
+        "comment": "女主形象鲜明（职场女性、冷静机智），老李心理扭曲刻画到位，但配角偏功能性"
+      },
+      "plot_density": {
+        "score": 9,
+        "max": 10,
+        "comment": "万字篇幅内多次反转，事件密集无冗余，每300字左右一个钩子点"
+      },
+      "twist_impact": {
+        "score": 9,
+        "max": 10,
+        "comment": "从闯入者身份揭晓到双胞胎设定，层层递进，开放式惊悚结尾余韵悠长"
+      },
+      "writing_technique": {
+        "score": 8,
+        "max": 10,
+        "comment": "触觉悬念、感官细节、第一人称沉浸感出色；少量情节（物业敲门契机）稍显巧合"
+      }
+    },
+    "structure_counts": {
+      "reversal_count": 6,
+      "reversals": [
+        {
+          "id": "R1",
+          "section": 1,
+          "desc": "触觉反转：以为是老公熊抱，发现手上老茧暴露不是丈夫"
+        },
+        {
+          "id": "R2",
+          "section": 6,
+          "desc": "门锁反转：逃到门口发现门被从内反锁，希望瞬间破灭"
+        },
+        {
+          "id": "R3",
+          "section": 9,
+          "desc": "救援反转：小王冲进门却被电击棒制服，希望-绝望交替"
+        },
+        {
+          "id": "R4",
+          "section": 10,
+          "desc": "身份反转：闯入者竟是女主常年帮助的流浪汉老李"
+        },
+        {
+          "id": "R5",
+          "section": 17,
+          "desc": "双胞胎反转：老李是两个人——哥哥复仇，弟弟早已入狱"
+        },
+        {
+          "id": "R6",
+          "section": 18,
+          "desc": "尾声反转：搬家司机露出老李的脸，开放式惊悚收尾"
+        }
+      ],
+      "climax_count": 5,
+      "climaxes": [
+        {
+          "id": "C1",
+          "section": 4,
+          "desc": "门锁被发现反锁，逃命希望彻底破碎"
+        },
+        {
+          "id": "C2",
+          "section": 9,
+          "desc": "小王被电击棒击倒，救援行动失败"
+        },
+        {
+          "id": "C3",
+          "section": 11,
+          "desc": "女主反击——额头撞鼻、双掌击耳、电击棒重击，反杀成功"
+        },
+        {
+          "id": "C4",
+          "section": 14,
+          "desc": "与小王合力制伏老李，胶带捆绑+等待警察"
+        },
+        {
+          "id": "C5",
+          "section": 18,
+          "desc": "搬家司机撕下口罩露出老李的脸，终极惊悚"
+        }
+      ],
+      "suspense_hook_count": 12,
+      "hook_recycle_count": 4,
+      "hook_recycles": [
+        {
+          "hook": "门锁反锁",
+          "first_use": "第5-6节",
+          "recycle": "第11节再次使用（钥匙在老李身上）"
+        },
+        {
+          "hook": "电击棒",
+          "first_use": "第9节击倒小王",
+          "recycle": "第11节女主夺过反击"
+        },
+        {
+          "hook": "胶带",
+          "first_use": "第8节封嘴",
+          "recycle": "第11节捆绑老李、第14节最终制伏"
+        },
+        {
+          "hook": "对讲机+身份称呼",
+          "first_use": "第17节哥哥记住小王的脸",
+          "recycle": "第18节对讲机喊出'老李'"
+        }
+      ]
+    },
+    "opening_type": "触觉悬念型——以第一人称感官细节（手上老茧）引爆危机，三行内建立核心冲突",
+    "ending_type": "开放式惊悚——搬家司机撕下口罩露出老李的脸，车厢驶向荒凉地带，戛然而止于威胁性笑声",
+    "narrative_perspective": "第一人称（女主视角）",
+    "timeline": "线性叙事+两处回忆插叙（老李身世、儿童溺亡事件）"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

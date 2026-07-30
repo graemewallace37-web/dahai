@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "word_count": 10287,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 8,
+    "setup_clues": 12,
+    "character_archetypes": 10,
+    "reusable_structures": 12,
+    "reversal_type": "人设反转"
+  },
+  "title": "不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？",
+    "author": "爱吃藤藤菜的蜗牛",
+    "platform": "番茄小说",
+    "genre": "现言甜宠/病娇/暗恋/先婚后爱/现代",
+    "word_count_cn": 10287,
+    "word_count_total": 13854,
+    "chapters": 19,
+    "date_analyzed": "2026-07-20",
+    "status": "completed",
+    "reversal_type": "人设反转",
+    "curve_type": "上行→突变极限型",
+    "structure_counts": {
+      "beats": 5,
+      "hooks": 5,
+      "setup_clues": 5,
+      "character_archetypes": 2,
+      "reusable_structures": 4,
+      "plot_nodes": 48
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

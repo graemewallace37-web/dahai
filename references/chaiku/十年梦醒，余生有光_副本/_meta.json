@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "word_count": 8924,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 3,
+    "character_archetypes": 10,
+    "reusable_structures": 12,
+    "reversal_type": "身份反转"
+  },
+  "title": "十年梦醒，余生有光",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "十年梦醒，余生有光",
+    "author": "奔跑的鹅",
+    "platform": "番茄小说",
+    "genre": "现代言情",
+    "sub_genres": [
+      "先虐后甜",
+      "追妻",
+      "替身",
+      "霸总"
+    ],
+    "word_count_chinese": 8651,
+    "word_count_total": 11438,
+    "chapter_count": 18,
+    "perspective": "第一人称",
+    "protagonist": "白染（女主）",
+    "male_leads": [
+      "裴寂（前男友/霸总）",
+      "顾恒（新欢/男主好友）"
+    ],
+    "ending": "HE（女主与新欢结婚）"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "超级无敌番茄短篇小说写手",
+  "slug": "super-fanqie-writer",
+  "version": "v2.10",
+  "author": "laishengyu",
+  "license": "MIT",
+  "updated": "2026-07-25",
+  "description": "超级无敌番茄短篇小说写手：全能短篇写作与题材自适应审核引擎；扫榜选题后一气呵成；支持内置 99 篇拆文库与用户显式本地样本对标；plan 硬对齐；去AI/真人网文质量门禁；final_gate --strict 按 audit_profile 自适应 hard/soft/advisory。主运行时 Grok Build；全量同构 OpenCode / Claude Code / QoderWork / WorkBuddy / Codex，不减配。",
+  "tone": "多题材短篇真人网文风",
+  "primary_runtime": "grok-build",
+  "runtimes": [
+    "grok-build",
+    "opencode",
+    "claude-code",
+    "qoderwork",
+    "workbuddy",
+    "codex",
+    "generic"
+  ],
+  "note": "默认 install --target grok；六端全量见 references/runtime-compat.md"
+}

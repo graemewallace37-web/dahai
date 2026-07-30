@@ -1,0 +1,51 @@
+{
+  "version": "2.0",
+  "word_count": 10602,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 5,
+    "setup_clues": 3,
+    "character_archetypes": 2,
+    "reusable_structures": 5,
+    "reversal_type": "认知反转"
+  },
+  "title": "虚荣的善事",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "虚荣的善事",
+    "author": "兰亭的探戈队",
+    "category": "男生生活、家庭",
+    "source": "虚荣的善事.txt",
+    "output_dir": "虚荣的善事",
+    "stats": {
+      "chinese_chars": 10264,
+      "total_chars": 17536,
+      "total_lines": 997,
+      "chapters": 12,
+      "word_count_approx": 10264
+    },
+    "structure": {
+      "narrative_mode": "第一人称",
+      "protagonist": "李宇（小宇）",
+      "core_conflict": "父母将500万拆迁款全捐给希望工程，拒绝给儿子150万买房首付，导致父子决裂",
+      "ending_type": "开放式结局（主角靠自己买房，与父母彻底断绝关系，找到新女友，各自安好）"
+    },
+    "timestamp": "2026-07-20",
+    "tool": {
+      "sed": "提取第3-998行（去除首尾广告）",
+      "python": "中文统计、章节/对话/结构分析",
+      "wc": "字节计数验证"
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

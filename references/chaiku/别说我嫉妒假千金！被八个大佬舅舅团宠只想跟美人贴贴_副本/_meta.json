@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 17229,
+  "genre_detected": "假千金团宠",
+  "created_at": "2026-07-19T06:19:04Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 6,
+    "setup_clues": 3,
+    "character_archetypes": 3,
+    "reusable_structures": 5,
+    "reversal_type": "认知反转"
+  },
+  "title": "别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

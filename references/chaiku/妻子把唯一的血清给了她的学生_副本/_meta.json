@@ -1,0 +1,60 @@
+{
+  "version": "2.0",
+  "word_count": 10832,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 10,
+    "setup_clues": 3,
+    "character_archetypes": 10,
+    "reusable_structures": 3,
+    "reversal_type": "认知反转"
+  },
+  "title": "妻子把唯一的血清给了她的学生",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "妻子把唯一的血清给了她的学生",
+    "author": "鹅笼书生",
+    "category": "脑洞、科幻末世、虐文、现代",
+    "intro": "丧尸末世，我为了救妻子，被丧尸抓伤。妻子却把唯一的血清，注射给了她的学生。他们被救走后，我变成了丧尸。妻子还在一直照顾她的学生，当她知道我真的死了，她崩溃了",
+    "copyright": "伏天文学",
+    "stats": {
+      "total_chars": 13747,
+      "total_chars_no_whitespace": 12339,
+      "chinese_chars": 10658,
+      "chinese_punctuation_chars": 2323,
+      "total_lines": 472,
+      "total_paragraphs": 472,
+      "chapters": 9,
+      "chapters_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "byte_count_utf8": 40257,
+      "approx_reading_time_minutes": 25
+    },
+    "narrative_pov": "第一人称·已故丈夫灵魂视角",
+    "setting": "丧尸末世",
+    "estimated_word_count_chinese": 10658,
+    "file_source": "妻子把唯一的血清给了她的学生.txt",
+    "output_dir": "妻子把唯一的血清给了她的学生",
+    "analysis_date": "2026-07-20"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

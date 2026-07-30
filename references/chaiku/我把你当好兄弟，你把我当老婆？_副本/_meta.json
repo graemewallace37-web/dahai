@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "word_count": 19980,
+  "genre_detected": "双男主",
+  "created_at": "2026-07-26T00:00:00Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 6,
+    "hooks": 6,
+    "setup_clues": 4,
+    "character_archetypes": 5,
+    "reusable_structures": 4,
+    "reversal_type": "认知反转"
+  },
+  "title": "我把你当好兄弟，你把我当老婆？",
+  "source_note": "imported from local 拆文库; meta normalized to schema 2.0; genre_detected mapped to existing chaiku frequency",
+  "quality_fixed_at": "2026-07-26",
+  "source_meta_preserved": {
+    "version": "2.0",
+    "word_count": 19980,
+    "genre_detected": "现代双男主（朋友变恋人、暗恋、甜宠沙雕喜剧）",
+    "created_at": "2026-07-26T00:00:00Z",
+    "stages_completed": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "last_stage_in_progress": null,
+    "structure_counts": {
+      "beats": 6,
+      "hooks": 6,
+      "setup_clues": 4,
+      "character_archetypes": 5,
+      "reusable_structures": 4,
+      "reversal_type": "认知反转"
+    }
+  }
+}

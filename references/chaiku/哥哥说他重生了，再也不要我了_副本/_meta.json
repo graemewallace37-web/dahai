@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "word_count": 20732,
+  "genre_detected": "重生复仇",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 11,
+    "setup_clues": 4,
+    "character_archetypes": 10,
+    "reusable_structures": 6,
+    "reversal_type": "认知反转"
+  },
+  "title": "哥哥说他重生了，再也不要我了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "pipeline": "sed → python → mkdir → write → wc -c",
+    "source": "哥哥说他重生了，再也不要我了.txt",
+    "output_dir": "哥哥说他重生了，再也不要我了",
+    "metadata": {
+      "title": "哥哥说他重生了，再也不要我了",
+      "author": "如火如荼",
+      "category": "婚姻家庭、金手指、女配、校园、家庭",
+      "intro": "哥哥说他重生了，再也不要我了",
+      "platform": "番茄小说",
+      "type": "短篇网文",
+      "total_chapters": 27,
+      "chapter_format": "数字序号（1-27）",
+      "chinese_chars": 20608,
+      "estimated_reading_time_min": 60
+    },
+    "stats": {
+      "chinese_chars": 20608,
+      "danmaku_count": 225,
+      "character_freq": {
+        "穆南乔_小乔": {
+          "mentions": 20,
+          "role": "女主/被弃妹妹"
+        },
+        "穆南洲_南洲": {
+          "mentions": 194,
+          "role": "前世男主/重生抛弃妹妹的哥哥"
+        },
+        "江辞_小辞": {
+          "mentions": 83,
+          "role": "男主/捡走女主的军区少爷"
+        },
+        "温玥_小玥": {
+          "mentions": 131,
+          "role": "真反派/白莲花"
+        },
+        "江营长": {
+          "mentions": 14,
+          "role": "女主的养父"
+        },
+        "江母": {
+          "mentions": 12,
+          "role": "女主的养母"
+        },
+        "江爷爷_老首长": {
+          "mentions": 9,
+          "role": "退长老首长"
+        },
+        "赵团长": {
+          "mentions": 16,
+          "role": "前世养父"
+        }
+      }
+    },
+    "plot_phases": {
+      "开篇弃养_1-4节": "哥哥在五岁生日时将女主遗弃给郊外小傻子，女主被江辞带回军区大院",
+      "前世记忆觉醒_5-9节": "女主高烧后觉醒前世记忆，明白哥哥重生真相，与温玥首次正面冲突",
+      "江家岁月_10-13节": "女主被江家正式收养，帮助江辞治疗心理疾病，改写江营长命运",
+      "校园重逢_14-17节": "高中时期重逢已落魄的穆南洲和温玥，江辞情感爆发",
+      "温玥反击_18-21节": "温玥诬陷偷项链失败，穆南洲终于认清现实",
+      "寿宴设局_22-24节": "江爷爷寿宴温玥设计爬床，被女主机智设局化解",
+      "结局_25-27节": "穆南洲心衰离世，温玥入狱十年，原作者点题，江辞表白未遂"
+    },
+    "genre_tags": [
+      "重生",
+      "反套路",
+      "女配觉醒",
+      "伪骨科",
+      "虐渣",
+      "爽文",
+      "婚姻家庭",
+      "校园",
+      "时代红利"
+    ],
+    "generated_at": "2025-07-20",
+    "tool_chain": "sed → python → mkdir → Write → wc -c"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

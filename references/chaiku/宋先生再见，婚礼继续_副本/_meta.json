@@ -1,0 +1,48 @@
+{
+  "version": "2.0",
+  "word_count": 10192,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 10,
+    "setup_clues": 6,
+    "character_archetypes": 10,
+    "reusable_structures": 10,
+    "reversal_type": "认知反转"
+  },
+  "title": "宋先生再见，婚礼继续",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "宋先生再见，婚礼继续",
+    "作者": "去虐文里卖喜糖",
+    "平台": "番茄小说",
+    "题材": [
+      "青春虐恋",
+      "大女主",
+      "爽文"
+    ],
+    "篇幅": "短篇",
+    "中文字数": 10178,
+    "总字符数": 13721,
+    "总字数含标点": 13096,
+    "章节数": 13,
+    "叙事视角": "第一人称",
+    "主角": "宁苒（女主）",
+    "主要角色": {
+      "宁苒": "女主，富家千金，宁家独女，性格曾为爱情妥协退让，最终觉醒",
+      "祁淮之": "男主，祁氏集团掌舵人，圈内金字塔尖人物，早对宁苒一见钟情，默默守护多年",
+      "宋文璟": "前未婚夫，优柔寡断，在宁苒和云瑶之间摇摆不定，最终失去女主",
+      "云瑶": "绿茶女配，宋文璟小青梅，心机深，伪造病情拆散男女主"
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

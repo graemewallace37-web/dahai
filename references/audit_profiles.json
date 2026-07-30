@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "default_profile": "generic_short",
+  "known_checks": [
+    "process_guard",
+    "delivery_check",
+    "deai_check",
+    "flavor_check",
+    "degeneration_check",
+    "prose_rhythm_check",
+    "format_check",
+    "dialogue_check",
+    "beat_density_check",
+    "chaiku_contract_check",
+    "plot_node_check",
+    "reversal_chain_check",
+    "review_check",
+    "opening_check",
+    "paywall_check",
+    "evidence_ladder_check",
+    "reversal_integrity_check",
+    "emotion_curve_check",
+    "platform_score"
+  ],
+  "checks": {
+    "global_hard": [
+      "process_guard",
+      "delivery_check",
+      "deai_check",
+      "flavor_check",
+      "degeneration_check",
+      "prose_rhythm_check",
+      "format_check",
+      "dialogue_check",
+      "beat_density_check",
+      "chaiku_contract_check",
+      "plot_node_check",
+      "review_check",
+      "platform_score"
+    ],
+    "social_evidence_only": [
+      "paywall_check",
+      "evidence_ladder_check",
+      "reversal_integrity_check",
+      "emotion_curve_check"
+    ]
+  },
+  "profiles": {
+    "generic_short": {
+      "label": "全能短篇 / 通用短篇",
+      "description": "默认审核画像。适用于未明确题材或非世情证据流短篇；严查结构、兑现、格式、去 AI、引用真实性和 plan 对齐，不强制付费点、证据阶梯、公开反杀或书面清算。",
+      "genre_id": "generic_short",
+      "hard_keys": [
+        "process_guard",
+        "delivery_check",
+        "deai_check",
+        "flavor_check",
+        "degeneration_check",
+        "prose_rhythm_check",
+        "format_check",
+        "dialogue_check",
+        "beat_density_check",
+        "chaiku_contract_check",
+        "plot_node_check",
+        "review_check",
+        "platform_score"
+      ],
+      "soft_keys": [
+        "opening_check",
+        "reversal_chain_check"
+      ],
+      "advisory_keys": [
+        "paywall_check",
+        "evidence_ladder_check",
+        "reversal_integrity_check",
+        "emotion_curve_check"
+      ],
+      "skip_keys": [],
+      "thresholds": {
+        "strict_opening_required": false,
+        "paywall_required": false,
+        "early_evidence_required": false,
+        "public_reversal_required": false,
+        "written_settlement_required": false,
+        "emotion_curve": "tension_upgrade_payoff",
+        "platform_score_min": 70
+      },
+      "lexicons": {
+        "anchor_terms": ["证据", "线索", "能力", "系统", "弹幕", "规则", "禁忌", "信物", "身份", "契约", "道具"],
+        "opening_terms": ["异常", "危险", "冲突", "秘密", "选择", "误会", "反常", "规则", "承诺", "倒计时"],
+        "tail_hook_terms": ["？", "！", "忽然", "突然", "却", "竟", "消息", "门", "声音", "脚步", "下一秒", "还有", "名单", "规则", "提示"]
+      },
+      "score_weights": {
+        "opening_retention": 25,
+        "platform_contract": 15,
+        "anchor_payoff": 15,
+        "reversal_integrity": 10,
+        "emotion_curve": 10,
+        "page_turn_rubric": 15,
+        "plan_fit": 10
+      }
+    },
+    "social_evidence_miniapp": {
+      "label": "世情证据流 / 小程序强爽",
+      "description": "婚恋背叛、世情打脸、点众/番茄/小程序证据清算画像。保留旧高标准：强开头、早段证据、两类证据、公开反杀、书面清算、付费点和羞辱→反击→爽感释放曲线。",
+      "genre_id": "social_evidence",
+      "hard_keys": [
+        "process_guard",
+        "delivery_check",
+        "deai_check",
+        "flavor_check",
+        "degeneration_check",
+        "prose_rhythm_check",
+        "format_check",
+        "dialogue_check",
+        "beat_density_check",
+        "chaiku_contract_check",
+        "plot_node_check",
+        "reversal_chain_check",
+        "review_check",
+        "opening_check",
+        "paywall_check",
+        "evidence_ladder_check",
+        "reversal_integrity_check",
+        "emotion_curve_check",
+        "platform_score"
+      ],
+      "soft_keys": [],
+      "advisory_keys": [],
+      "skip_keys": [],
+      "thresholds": {
+        "strict_opening_required": true,
+        "paywall_required": true,
+        "early_evidence_required": true,
+        "evidence_types_min": 2,
+        "public_reversal_required": true,
+        "written_settlement_required": true,
+        "emotion_curve": "humiliation_counterattack_release",
+        "platform_score_min": 80
+      },
+      "lexicons": {
+        "anchor_terms": ["聊天记录", "微信", "转账", "礼簿", "账册", "录音", "监控", "合同", "协议", "证据"],
+        "opening_terms": ["婚礼", "退婚", "出轨", "背叛", "小三", "当众", "证据", "礼簿", "聊天记录", "报警"],
+        "tail_hook_terms": ["证据", "名单", "手机", "消息", "电话", "转账", "录音", "监控", "报警", "跪下", "公开"]
+      },
+      "score_weights": {
+        "opening_retention": 20,
+        "platform_contract": 15,
+        "paywall_delivery": 15,
+        "evidence_ladder": 15,
+        "reversal_integrity": 10,
+        "emotion_curve": 10,
+        "page_turn_rubric": 10,
+        "plan_fit": 5
+      }
+    },
+    "rebirth_revenge": {
+      "label": "重生复仇短篇",
+      "description": "重生、前世债、复仇改命类短篇。第一版沿用通用硬门禁，专属检查先 advisory。",
+      "extends": "generic_short",
+      "genre_id": "rebirth_revenge",
+      "lexicons": {
+        "anchor_terms": ["重生", "前世", "上一世", "改命", "复仇", "账", "机会", "选择"]
+      }
+    },
+    "goldfinger_short": {
+      "label": "金手指 / 系统 / 弹幕短篇",
+      "description": "系统、弹幕、读心、能力规则类短篇。第一版沿用通用硬门禁，重点关注规则兑现。",
+      "extends": "generic_short",
+      "genre_id": "goldfinger_short",
+      "lexicons": {
+        "anchor_terms": ["系统", "弹幕", "读心", "能力", "提示", "规则", "倒计时", "任务"]
+      }
+    },
+    "suspense_folk": {
+      "label": "悬疑 / 民俗 / 怪谈短篇",
+      "description": "悬疑、民俗、怪谈、禁忌规则类短篇。第一版沿用通用硬门禁，允许异常氛围开头但要求线索回收。",
+      "extends": "generic_short",
+      "genre_id": "suspense_folk",
+      "lexicons": {
+        "anchor_terms": ["线索", "禁忌", "规则", "村规", "怪谈", "影子", "门", "香", "纸人", "红绳"]
+      }
+    },
+    "danmei_relation": {
+      "label": "双男主 / 关系流短篇",
+      "description": "双男主、纯爱、关系拉扯类短篇。第一版沿用通用硬门禁，重点关注关系选择兑现。",
+      "extends": "generic_short",
+      "genre_id": "danmei_relation",
+      "lexicons": {
+        "anchor_terms": ["关系", "承诺", "误会", "选择", "搭档", "好兄弟", "纯爱", "双男主"]
+      }
+    },
+    "identity_misplacement": {
+      "label": "身份错位 / 真假关系短篇",
+      "description": "真假千金、认错人、替身、身份反转类短篇。第一版沿用通用硬门禁，重点关注身份标记回收。",
+      "extends": "generic_short",
+      "genre_id": "identity_misplacement",
+      "lexicons": {
+        "anchor_terms": ["身份", "认错", "替身", "真假", "亲子鉴定", "信物", "名字", "档案"]
+      }
+    }
+  }
+}

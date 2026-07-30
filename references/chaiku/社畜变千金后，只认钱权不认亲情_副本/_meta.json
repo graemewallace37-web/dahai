@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 16165,
+  "genre_detected": "假千金团宠",
+  "created_at": "2026-07-19T06:22:28Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 5,
+    "setup_clues": 3,
+    "character_archetypes": 4,
+    "reusable_structures": 5,
+    "reversal_type": "无反转"
+  },
+  "title": "社畜变千金后，只认钱权不认亲情",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

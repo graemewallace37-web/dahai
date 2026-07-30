@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 11801,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-19T06:31:21Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 9,
+    "setup_clues": 5,
+    "character_archetypes": 4,
+    "reusable_structures": 5,
+    "reversal_type": "认知反转"
+  },
+  "title": "看上支教老师了，怎么让他当我老公？",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

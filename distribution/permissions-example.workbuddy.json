@@ -1,0 +1,12 @@
+{
+  "//说明": "WorkBuddy 自用安装权限示例。合并进 WorkBuddy 权限配置；路径按实际安装位置调整。",
+  "//version": "v2.10",
+  "permissions": {
+    "allow": [
+      "Bash(python3 ~/.workbuddy/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 --version*)",
+      "Bash(python3 -m unittest*)",
+      "Bash(rg *)"
+    ]
+  }
+}

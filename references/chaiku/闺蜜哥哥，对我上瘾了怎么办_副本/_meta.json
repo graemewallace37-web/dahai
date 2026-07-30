@@ -1,0 +1,60 @@
+{
+  "version": "2.0",
+  "word_count": 8651,
+  "genre_detected": "亲密圈合谋",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 5,
+    "character_archetypes": 10,
+    "reusable_structures": 12,
+    "reversal_type": "认知反转"
+  },
+  "title": "闺蜜哥哥，对我上瘾了怎么办",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "闺蜜哥哥，对我上瘾了怎么办",
+    "author": "赚他一百个亿",
+    "genre": "现代言情",
+    "sub_genre": "甜宠/霸总/闺蜜哥哥",
+    "platform": "番茄小说",
+    "word_count_chinese": 8381,
+    "word_count_total": 11024,
+    "chapter_count": 18,
+    "perspective": "第一人称",
+    "protagonist": "景童",
+    "love_interest": "李胤",
+    "five_dimension_rating": {
+      "人设": {
+        "score": 7,
+        "comment": "女主软萌甜妹+男主腹黑霸总形象清晰，但偏类型化，闺蜜角色略显工具人"
+      },
+      "节奏": {
+        "score": 8,
+        "comment": "短章节快推进，每章1-2个场景，18章完成从初遇到求婚的完整恋爱弧线"
+      },
+      "情绪拉扯": {
+        "score": 8,
+        "comment": "甜蜜推拉→相亲误会→拉黑→翻窗解释→求婚，情绪起伏设计成熟"
+      },
+      "爽点": {
+        "score": 7,
+        "comment": "霸总守护、吃醋挡酒、名画礼物、钻戒求婚均为经典甜宠爽点"
+      },
+      "甜度": {
+        "score": 9,
+        "comment": "糖分极高，全文围绕甜宠展开，台词撩拨、肢体接触频繁，属于高糖甜文"
+      }
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

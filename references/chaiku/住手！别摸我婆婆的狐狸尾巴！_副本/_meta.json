@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 14767,
+  "genre_detected": "民俗怪谈",
+  "created_at": "2026-07-20T09:47:07Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 6,
+    "setup_clues": 3,
+    "character_archetypes": 5,
+    "reusable_structures": 4,
+    "reversal_type": "身份反转"
+  },
+  "title": "住手！别摸我婆婆的狐狸尾巴！",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

@@ -1,0 +1,56 @@
+{
+  "version": "2.0",
+  "word_count": 9706,
+  "genre_detected": "亲密圈合谋",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 4,
+    "setup_clues": 5,
+    "character_archetypes": 10,
+    "reusable_structures": 5,
+    "reversal_type": "身份反转"
+  },
+  "title": "和闺蜜去了一次游泳馆后我怀孕了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "和闺蜜去了一次游泳馆后我怀孕了",
+    "author": "长青河",
+    "platform": "番茄小说",
+    "category": "女生生活",
+    "subCategories": [
+      "重生",
+      "复仇",
+      "现代"
+    ],
+    "type": "短篇",
+    "wordCount": {
+      "chinese": 9525,
+      "total": 12255
+    },
+    "chapters": 16,
+    "perspective": "第一人称女主视角",
+    "tense": "重生",
+    "pov": "周颜雨",
+    "characters": {
+      "protagonist": "周颜雨",
+      "antagonists": [
+        "陈冉（闺蜜）",
+        "徐明/徐阳（男友）"
+      ],
+      "supporting": [
+        "颜雨父母",
+        "陈父"
+      ]
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

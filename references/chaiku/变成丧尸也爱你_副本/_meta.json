@@ -1,0 +1,215 @@
+{
+  "version": "2.0",
+  "word_count": 9120,
+  "genre_detected": "末世脑洞",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 6,
+    "hooks": 8,
+    "setup_clues": 3,
+    "character_archetypes": 2,
+    "reusable_structures": 5,
+    "reversal_type": "认知反转"
+  },
+  "title": "变成丧尸也爱你",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "变成丧尸也爱你",
+    "author": "九九月",
+    "category": "末日求生, 科幻, 沙雕搞笑, 家庭",
+    "description": "变成丧尸也爱你",
+    "source_file": "变成丧尸也爱你.txt",
+    "output_dir": "变成丧尸也爱你",
+    "statistics": {
+      "total_chinese_chars": 8851,
+      "total_words": 8854,
+      "total_chars_no_space": 11907,
+      "total_paragraphs": 718,
+      "total_chapters": 22,
+      "avg_chapter_chinese_chars": 402,
+      "chapter_range": "169 - 835 字"
+    },
+    "tags": [
+      "末日求生",
+      "科幻",
+      "沙雕搞笑",
+      "家庭",
+      "丧尸",
+      "母女情",
+      "短篇",
+      "番茄小说"
+    ],
+    "chapters": [
+      {
+        "num": 1,
+        "chinese_chars": 210,
+        "words": 210,
+        "paragraphs": 18,
+        "summary": "女主逛超市被小孩咬伤，发现自己变成低精力丧尸"
+      },
+      {
+        "num": 2,
+        "chinese_chars": 551,
+        "words": 551,
+        "paragraphs": 50,
+        "summary": "变成丧尸后思念妈妈，开始长途跋涉回家"
+      },
+      {
+        "num": 3,
+        "chinese_chars": 428,
+        "words": 428,
+        "paragraphs": 38,
+        "summary": "回到家，妈妈接纳她，给她洗澡、纳鞋垫"
+      },
+      {
+        "num": 4,
+        "chinese_chars": 167,
+        "words": 167,
+        "paragraphs": 19,
+        "summary": "妈妈在家看书学医术，试图治疗女儿"
+      },
+      {
+        "num": 5,
+        "chinese_chars": 298,
+        "words": 298,
+        "paragraphs": 25,
+        "summary": "身体开始腐烂，妈妈耐心照顾，把腐化当牛粪味"
+      },
+      {
+        "num": 6,
+        "chinese_chars": 603,
+        "words": 604,
+        "paragraphs": 43,
+        "summary": "邻居赵婶子来访，妈妈巧妙掩饰女儿变丧尸的事实"
+      },
+      {
+        "num": 7,
+        "chinese_chars": 349,
+        "words": 349,
+        "paragraphs": 26,
+        "summary": "戴上头盔下地干活，李叔被吓跑"
+      },
+      {
+        "num": 8,
+        "chinese_chars": 264,
+        "words": 264,
+        "paragraphs": 21,
+        "summary": "村民围堵要交出二丫，妈妈拿菜刀对峙，村长妥协"
+      },
+      {
+        "num": 9,
+        "chinese_chars": 324,
+        "words": 324,
+        "paragraphs": 23,
+        "summary": "丧尸危机蔓延，女主成为守村人，保护村子"
+      },
+      {
+        "num": 10,
+        "chinese_chars": 525,
+        "words": 525,
+        "paragraphs": 42,
+        "summary": "赵婶子家遇丧尸，女主击退丧尸；丧尸恐惧女主"
+      },
+      {
+        "num": 11,
+        "chinese_chars": 169,
+        "words": 169,
+        "paragraphs": 12,
+        "summary": "村民适应女主，村长用物资换女主守村口"
+      },
+      {
+        "num": 12,
+        "chinese_chars": 670,
+        "words": 670,
+        "paragraphs": 58,
+        "summary": "皮肤脱落，妈妈照顾；新人入村，女主威慑丧尸"
+      },
+      {
+        "num": 13,
+        "chinese_chars": 501,
+        "words": 501,
+        "paragraphs": 39,
+        "summary": "外来者惊讶女主能被驯服；女主长新肉，医生抽血研究"
+      },
+      {
+        "num": 14,
+        "chinese_chars": 835,
+        "words": 835,
+        "paragraphs": 53,
+        "summary": "狗蛋变成丧尸背着孩子回村，英雄牺牲；女主救回婴儿"
+      },
+      {
+        "num": 15,
+        "chinese_chars": 444,
+        "words": 444,
+        "paragraphs": 34,
+        "summary": "发现血液有抗体能救人类，妈妈害怕女儿被切片"
+      },
+      {
+        "num": 16,
+        "chinese_chars": 239,
+        "words": 239,
+        "paragraphs": 18,
+        "summary": "实验室来人抓女主，妈妈带女儿躲进后山"
+      },
+      {
+        "num": 17,
+        "chinese_chars": 449,
+        "words": 449,
+        "paragraphs": 35,
+        "summary": "正规军队找到母女，妈妈谈判后同意去实验室"
+      },
+      {
+        "num": 18,
+        "chinese_chars": 309,
+        "words": 309,
+        "paragraphs": 20,
+        "summary": "到实验室后女主出现分离焦虑；妈妈照顾其他丧尸"
+      },
+      {
+        "num": 19,
+        "chinese_chars": 493,
+        "words": 493,
+        "paragraphs": 37,
+        "summary": "丧尸围攻实验室，母女保护研究员发射抗体"
+      },
+      {
+        "num": 20,
+        "chinese_chars": 276,
+        "words": 276,
+        "paragraphs": 24,
+        "summary": "抗体雨落下，所有丧尸静止；女主进入修复期"
+      },
+      {
+        "num": 22,
+        "chinese_chars": 518,
+        "words": 520,
+        "paragraphs": 40,
+        "summary": "恢复后回村，温暖重逢。母女对话：无论变成什么都爱你"
+      }
+    ],
+    "structure": {
+      "start": "逛超市被咬变成丧尸",
+      "development": "回家被妈妈接纳 → 在村中生活 → 对抗丧尸保护村子",
+      "climax": "狗蛋牺牲送孩子；血液抗体被发现；丧尸围攻实验室",
+      "ending": "注射抗体恢复人形，一家回村团圆"
+    },
+    "features": [
+      "沙雕风格开篇，降低恐怖感",
+      "低精力丧尸设定具有网感与反差萌",
+      "妈妈视角始终将女儿当正常人对待",
+      "亲情线贯穿始终，情感层层递进",
+      "配角（赵婶子、狗蛋、村长、小丧尸团团）均有完整弧光",
+      "AI助手'小豆'梗增加时代感与幽默感"
+    ]
+  },
+  "quality_fixed_at": "2026-07-22"
+}

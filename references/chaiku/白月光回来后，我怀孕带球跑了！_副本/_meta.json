@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 13200,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-20T10:17:39Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 5,
+    "setup_clues": 3,
+    "character_archetypes": 3,
+    "reusable_structures": 4,
+    "reversal_type": "信息反转"
+  },
+  "title": "白月光回来后，我怀孕带球跑了！",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

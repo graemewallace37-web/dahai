@@ -1,0 +1,60 @@
+{
+  "version": "2.0",
+  "word_count": 9754,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 11,
+    "setup_clues": 8,
+    "character_archetypes": 10,
+    "reusable_structures": 5,
+    "reversal_type": "认知反转"
+  },
+  "title": "虐文女主长了嘴",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "version": "3.0.0",
+    "word_count": 9754,
+    "total_non_ws_chars": 11235,
+    "title": "虐文女主长了嘴",
+    "author": "七月",
+    "genre_detected": [
+      "虐文",
+      "穿越",
+      "豪门总裁",
+      "大女主",
+      "爽文",
+      "白月光"
+    ],
+    "platform": "番茄短篇",
+    "chapters": 10,
+    "created_at": "2026-07-20T00:00:00+08:00",
+    "stages_completed": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "last_stage_in_progress": null,
+    "structure_counts": {
+      "total_plot_nodes": 36,
+      "functional_sections": 6,
+      "reversal_count": 4,
+      "character_count": 10,
+      "golden_lines": 6,
+      "avg_nodes_per_chapter": 3.6,
+      "emotional_cycles": 5
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "word_count": 8609,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 4,
+    "character_archetypes": 10,
+    "reusable_structures": 9,
+    "reversal_type": "无反转"
+  },
+  "title": "她在原点",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "她在原点",
+    "作者": "时紫",
+    "分类": [
+      "青春虐恋",
+      "豪门总裁",
+      "虐文"
+    ],
+    "类型": "短篇言情",
+    "篇幅": "短篇",
+    "总字数": 8609,
+    "总字符数": 13770,
+    "章节数": 27,
+    "平台": "番茄小说",
+    "视角": "第一人称女主视角",
+    "时间线": "双线叙事（七年前回忆线 + 现在重逢线）",
+    "结局": "HE（团圆结局）"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

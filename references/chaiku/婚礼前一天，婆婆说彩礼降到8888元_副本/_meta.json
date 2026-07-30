@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 8909,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-19T08:00:00Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 6,
+    "setup_clues": 3,
+    "character_archetypes": 3,
+    "reusable_structures": 5,
+    "reversal_type": "无反转"
+  },
+  "title": "婚礼前一天，婆婆说彩礼降到8888元",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

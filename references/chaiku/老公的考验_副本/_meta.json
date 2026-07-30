@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "word_count": 9157,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 5,
+    "setup_clues": 3,
+    "character_archetypes": 7,
+    "reusable_structures": 9,
+    "reversal_type": "认知反转"
+  },
+  "title": "老公的考验",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "老公的考验",
+    "作者": "花花呀",
+    "分类": [
+      "现实情感",
+      "逆袭",
+      "白月光",
+      "爽文",
+      "豪门世家"
+    ],
+    "平台来源": "黑岩小说",
+    "字数": 8905,
+    "总字节": 34403,
+    "总行数": 410,
+    "拆文日期": "2026-07-20",
+    "核心标签": [
+      "装穷",
+      "替身",
+      "白月光",
+      "豪门",
+      "逆袭",
+      "离婚",
+      "打脸",
+      "创业成功",
+      "PUA控制",
+      "直播",
+      "互联网曝光"
+    ],
+    "故事类型": "世情短篇/逆袭爽文",
+    "视角": "第一人称女主视角（沈悦）",
+    "篇幅": "短篇（约9000字）"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "word_count": 10112,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 9,
+    "character_archetypes": 10,
+    "reusable_structures": 12,
+    "reversal_type": "认知反转"
+  },
+  "title": "和太子爷HE后，竹马追妻火葬场了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "和太子爷HE后，竹马追妻火葬场了",
+    "author": "香蕉啵拿拿",
+    "category": "现言甜宠",
+    "subcategories": [
+      "追妻火葬场",
+      "暗恋",
+      "霸总",
+      "豪门世家"
+    ],
+    "source": "番茄小说",
+    "word_count": {
+      "chinese_characters": 10081,
+      "total_characters_no_space": 13408,
+      "total_characters": 14041
+    },
+    "chapter_count": 27,
+    "chapter_labeling": "1-13, 12-27（编号有重复12/13）",
+    "narrative_perspective": "第一人称（陈小满视角）",
+    "rating": {
+      "总体评分": 85,
+      "开篇吸引力": 88,
+      "人设塑造": 90,
+      "情绪拉扯": 87,
+      "节奏把控": 83,
+      "反转设计": 82,
+      "结尾力度": 80,
+      "去AI化": 90,
+      "商业价值": 85
+    },
+    "rating_notes": {
+      "开篇吸引力": "开篇以竹马与新女友的冲突直接切入，黄金三行即展示核心矛盾，代入感强",
+      "人设塑造": "三主角人设层次分明：陈小满的清醒成长线、沈烈的暗恋长线、周序的追悔线均完整",
+      "情绪拉扯": "聚会当众宣示新男友+沈烈暗恋揭秘高潮部分情绪张力极强",
+      "节奏把控": "27章短小精悍，每章约370字，节奏明快适合短篇阅读",
+      "反转设计": "暗恋揭秘——沈烈从高中器材室开始的暗恋线是核心反转，铺垫足、爆发力强",
+      "结尾力度": "结尾以国赛夺冠+周序出国收束，稍显常规但符合HE预期",
+      "去AI化": "语言自然流畅，大量口语化对话和细节描写，无AI模板痕迹",
+      "商业价值": "追妻火葬场+暗恋+霸总三者叠加，标签精准，商业转化率高"
+    },
+    "core_elements": {
+      "主线": "陈小满从暗恋竹马周序到放下过去、接受太子爷沈烈的心路历程",
+      "暗线": "沈烈从高中器材室开始的多年暗恋",
+      "对照组": "周序（摇摆不定/追悔莫及）vs 沈烈（坚定不移/深情守护）",
+      "闺蜜线": "秦灿作为闺蜜和剧情催化剂，承担推理揭底功能"
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

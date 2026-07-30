@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 18427,
+  "genre_detected": "金手指爽文",
+  "created_at": "2026-07-19T06:18:00Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 6,
+    "setup_clues": 4,
+    "character_archetypes": 3,
+    "reusable_structures": 5,
+    "reversal_type": "身份反转"
+  },
+  "title": "嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

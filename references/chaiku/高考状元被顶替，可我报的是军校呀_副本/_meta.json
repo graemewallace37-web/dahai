@@ -1,0 +1,55 @@
+{
+  "version": "2.0",
+  "word_count": 10399,
+  "genre_detected": "身份错位整蛊",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 5,
+    "character_archetypes": 10,
+    "reusable_structures": 8,
+    "reversal_type": "身份反转"
+  },
+  "title": "高考状元被顶替，可我报的是军校呀",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "高考状元被顶替，可我报的是军校呀",
+    "作者": "余笙不漫长",
+    "分类": [
+      "婚姻家庭",
+      "打脸逆袭",
+      "爽文",
+      "现代"
+    ],
+    "平台": "番茄小说",
+    "篇幅类型": "短篇爽文",
+    "总字数": 10399,
+    "章节数": 10,
+    "各章字数": [
+      711,
+      741,
+      1696,
+      1546,
+      788,
+      955,
+      1017,
+      823,
+      987,
+      1135
+    ],
+    "平均每章字数": 1039,
+    "主角": "程婉",
+    "核心反派": "程青山",
+    "助攻反派": "陈红婷"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

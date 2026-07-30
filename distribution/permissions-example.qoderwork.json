@@ -1,0 +1,18 @@
+{
+  "//说明": "QoderWork 权限/命令允许示例。把 python3 脚本路径加入允许列表，减少门禁脚本弹窗。路径按实际安装位置调整。",
+  "//version": "v2.10",
+  "//主路径": "~/.qoderwork/skills/super-fanqie-writer",
+  "//项目级": "<workspace>/.qoderwork/skills/super-fanqie-writer",
+  "//VM": "/root/.qoderwork/skills/super-fanqie-writer",
+  "permissions": {
+    "allow": [
+      "Bash(python3 ~/.qoderwork/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 /root/.qoderwork/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 **/.qoderwork/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 --version*)",
+      "Bash(python3 -m unittest*)",
+      "Bash(rg *)",
+      "Bash(grep *)"
+    ]
+  }
+}

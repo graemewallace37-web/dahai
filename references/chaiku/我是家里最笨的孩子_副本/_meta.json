@@ -1,0 +1,194 @@
+{
+  "version": "2.0",
+  "word_count": 16512,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 3,
+    "setup_clues": 5,
+    "character_archetypes": 3,
+    "reusable_structures": 3,
+    "reversal_type": "认知反转"
+  },
+  "title": "我是家里最笨的孩子",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "我是家里最笨的孩子",
+    "author": "爆米没有花",
+    "categories": [
+      "婚姻家庭",
+      "先虐后甜",
+      "家庭",
+      "现代"
+    ],
+    "intro": "我是家里最笨的孩子",
+    "total_chars": 18297,
+    "chapter_count": 25,
+    "chapter_stats": [
+      {
+        "order": 1,
+        "label_num": 1,
+        "chars": 705,
+        "paragraphs": 38
+      },
+      {
+        "order": 2,
+        "label_num": 2,
+        "chars": 1508,
+        "paragraphs": 90
+      },
+      {
+        "order": 3,
+        "label_num": 3,
+        "chars": 1015,
+        "paragraphs": 58
+      },
+      {
+        "order": 4,
+        "label_num": 4,
+        "chars": 380,
+        "paragraphs": 30
+      },
+      {
+        "order": 5,
+        "label_num": 5,
+        "chars": 633,
+        "paragraphs": 36
+      },
+      {
+        "order": 6,
+        "label_num": 6,
+        "chars": 660,
+        "paragraphs": 35
+      },
+      {
+        "order": 7,
+        "label_num": 7,
+        "chars": 1004,
+        "paragraphs": 49
+      },
+      {
+        "order": 8,
+        "label_num": 8,
+        "chars": 158,
+        "paragraphs": 14
+      },
+      {
+        "order": 9,
+        "label_num": 9,
+        "chars": 817,
+        "paragraphs": 58
+      },
+      {
+        "order": 10,
+        "label_num": 10,
+        "chars": 429,
+        "paragraphs": 30
+      },
+      {
+        "order": 11,
+        "label_num": 11,
+        "chars": 797,
+        "paragraphs": 60
+      },
+      {
+        "order": 12,
+        "label_num": 12,
+        "chars": 414,
+        "paragraphs": 18
+      },
+      {
+        "order": 13,
+        "label_num": 13,
+        "chars": 1619,
+        "paragraphs": 111
+      },
+      {
+        "order": 14,
+        "label_num": 14,
+        "chars": 914,
+        "paragraphs": 48
+      },
+      {
+        "order": 15,
+        "label_num": 14,
+        "chars": 417,
+        "paragraphs": 26
+      },
+      {
+        "order": 16,
+        "label_num": 13,
+        "chars": 523,
+        "paragraphs": 34
+      },
+      {
+        "order": 17,
+        "label_num": 14,
+        "chars": 850,
+        "paragraphs": 55
+      },
+      {
+        "order": 18,
+        "label_num": 15,
+        "chars": 402,
+        "paragraphs": 24
+      },
+      {
+        "order": 19,
+        "label_num": 16,
+        "chars": 283,
+        "paragraphs": 20
+      },
+      {
+        "order": 20,
+        "label_num": 17,
+        "chars": 1381,
+        "paragraphs": 73
+      },
+      {
+        "order": 21,
+        "label_num": 18,
+        "chars": 445,
+        "paragraphs": 22
+      },
+      {
+        "order": 22,
+        "label_num": 19,
+        "chars": 626,
+        "paragraphs": 34
+      },
+      {
+        "order": 23,
+        "label_num": 20,
+        "chars": 756,
+        "paragraphs": 32
+      },
+      {
+        "order": 24,
+        "label_num": 21,
+        "chars": 228,
+        "paragraphs": 12
+      },
+      {
+        "order": 25,
+        "label_num": 22,
+        "chars": 1333,
+        "paragraphs": 82
+      }
+    ],
+    "numbering_issues": [
+      "section_15_num_14_prev_14",
+      "section_16_num_13_prev_14"
+    ]
+  },
+  "quality_fixed_at": "2026-07-22"
+}

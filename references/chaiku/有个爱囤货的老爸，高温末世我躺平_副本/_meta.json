@@ -1,0 +1,114 @@
+{
+  "version": "2.0",
+  "word_count": 13558,
+  "genre_detected": "末世脑洞",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 12,
+    "setup_clues": 5,
+    "character_archetypes": 10,
+    "reusable_structures": 3,
+    "reversal_type": "无反转"
+  },
+  "title": "有个爱囤货的老爸，高温末世我躺平",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "有个爱囤货的老爸，高温末世我躺平",
+    "author": "漫赏落日",
+    "genre": [
+      "末日求生",
+      "大女主",
+      "重生"
+    ],
+    "platform": "番茄小说",
+    "type": "短篇",
+    "description": "有个爱囤货的老爸，高温末世我躺平",
+    "statistics": {
+      "total_chars": 18609,
+      "chinese_chars_with_punc": 17057,
+      "pure_chinese_chars": 13373,
+      "total_lines": 855,
+      "non_empty_lines": 851,
+      "paragraphs": 3,
+      "chapters": 12,
+      "prologue_words": 312,
+      "total_body_words": 13373,
+      "indent_ratio": 99.2,
+      "dialog_ratio": 28.8
+    },
+    "chapter_list": [
+      {
+        "chapter": "序章",
+        "words": 312
+      },
+      {
+        "chapter": 1,
+        "words": 736
+      },
+      {
+        "chapter": 2,
+        "words": 717
+      },
+      {
+        "chapter": 3,
+        "words": 1075
+      },
+      {
+        "chapter": 4,
+        "words": 1510
+      },
+      {
+        "chapter": 5,
+        "words": 846
+      },
+      {
+        "chapter": 6,
+        "words": 1169
+      },
+      {
+        "chapter": 7,
+        "words": 1109
+      },
+      {
+        "chapter": 8,
+        "words": 1100
+      },
+      {
+        "chapter": 9,
+        "words": 1294
+      },
+      {
+        "chapter": 10,
+        "words": 1088
+      },
+      {
+        "chapter": 11,
+        "words": 1324
+      },
+      {
+        "chapter": 12,
+        "words": 1093
+      }
+    ],
+    "structure": {
+      "narrative_mode": "第一人称",
+      "protagonist": "张渺",
+      "core_trope": "重生复仇+囤货末世+父女亲情",
+      "ending_type": "开放式续写型",
+      "male_lead": "顾言",
+      "antagonist": "林峰、王阿姨母子、天启组织"
+    },
+    "source_file": "有个爱囤货的老爸，高温末世我躺平.txt",
+    "analysis_date": "2026-07-20"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

@@ -1,0 +1,51 @@
+{
+  "version": "2.0",
+  "word_count": 9268,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 4,
+    "hooks": 11,
+    "setup_clues": 7,
+    "character_archetypes": 5,
+    "reusable_structures": 3,
+    "reversal_type": "认知反转"
+  },
+  "title": "我京圈太子爷，有点绷不住了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "书名": "我京圈太子爷，有点绷不住了",
+    "作者": "芝麻桂花糕",
+    "分类": [
+      "男生生活",
+      "霸总",
+      "校园",
+      "豪门世家"
+    ],
+    "题材标签": [
+      "京圈",
+      "脑洞",
+      "伪人世界",
+      "反套路",
+      "轻松",
+      "爽文"
+    ],
+    "平台": "番茄小说",
+    "篇幅": "短篇",
+    "总字数": 9268,
+    "总字符数": 11897,
+    "段落数": 553,
+    "不重复中文字数": 1077,
+    "章节数": 10,
+    "叙事视角": "第一人称"
+  },
+  "quality_fixed_at": "2026-07-22"
+}

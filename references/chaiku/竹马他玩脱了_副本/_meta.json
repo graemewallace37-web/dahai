@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "word_count": 14337,
+  "genre_detected": "女频余韵",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 4,
+    "setup_clues": 12,
+    "character_archetypes": 10,
+    "reusable_structures": 6,
+    "reversal_type": "无反转"
+  },
+  "title": "竹马他玩脱了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {},
+  "quality_fixed_at": "2026-07-22"
+}

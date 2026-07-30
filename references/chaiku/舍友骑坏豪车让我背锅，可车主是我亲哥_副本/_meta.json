@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "word_count": 15475,
+  "genre_detected": "亲密圈合谋",
+  "created_at": "2026-07-19T14:21:00Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 5,
+    "hooks": 8,
+    "setup_clues": 4,
+    "character_archetypes": 4,
+    "reusable_structures": 5,
+    "reversal_type": "身份反转"
+  },
+  "title": "舍友骑坏豪车让我背锅，可车主是我亲哥",
+  "source_note": "imported from WorkBuddy小说/拆文库",
+  "quality_fixed_at": "2026-07-22"
+}

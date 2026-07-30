@@ -1,0 +1,2661 @@
+{
+  "schema_version": 1,
+  "package_name": "super-fanqie-writer",
+  "runtime": "grok-build",
+  "version": "2.10",
+  "output_basename": "超级无敌番茄短篇小说写手-v2.10-GrokBuild全端版",
+  "files": [
+    {
+      "source": "distribution/AGENTS.snippet.md",
+      "target": "AGENTS.snippet.md"
+    },
+    {
+      "source": "CHANGELOG.md",
+      "target": "CHANGELOG.md"
+    },
+    {
+      "source": "LICENSE",
+      "target": "LICENSE"
+    },
+    {
+      "source": "distribution/README.claude.md",
+      "target": "README.claude.md"
+    },
+    {
+      "source": "distribution/README.codex.md",
+      "target": "README.codex.md"
+    },
+    {
+      "source": "distribution/README.grok.md",
+      "target": "README.md"
+    },
+    {
+      "source": "distribution/README.opencode.md",
+      "target": "README.opencode.md"
+    },
+    {
+      "source": "distribution/README.qoderwork.md",
+      "target": "README.qoderwork.md"
+    },
+    {
+      "source": "distribution/README.workbuddy.md",
+      "target": "README.workbuddy.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "_meta.json",
+      "target": "_meta.json"
+    },
+    {
+      "source": "assets/character_template.md",
+      "target": "assets/character_template.md"
+    },
+    {
+      "source": "assets/cover_prompt_template.md",
+      "target": "assets/cover_prompt_template.md"
+    },
+    {
+      "source": "assets/delivery_template/小节大纲.md",
+      "target": "assets/delivery_template/小节大纲.md"
+    },
+    {
+      "source": "assets/delivery_template/标签.txt",
+      "target": "assets/delivery_template/标签.txt"
+    },
+    {
+      "source": "assets/delivery_template/正文.md",
+      "target": "assets/delivery_template/正文.md"
+    },
+    {
+      "source": "assets/delivery_template/设定.md",
+      "target": "assets/delivery_template/设定.md"
+    },
+    {
+      "source": "assets/delivery_template/过程检查点.md",
+      "target": "assets/delivery_template/过程检查点.md"
+    },
+    {
+      "source": "assets/outline_template.md",
+      "target": "assets/outline_template.md"
+    },
+    {
+      "source": "assets/sample_一车烂菜做局反杀.md",
+      "target": "assets/sample_一车烂菜做局反杀.md"
+    },
+    {
+      "source": "assets/sample_亲密圈合谋流量背叛.md",
+      "target": "assets/sample_亲密圈合谋流量背叛.md"
+    },
+    {
+      "source": "assets/sample_假千金团宠反杀.md",
+      "target": "assets/sample_假千金团宠反杀.md"
+    },
+    {
+      "source": "assets/sample_双男主白眼狼反水.md",
+      "target": "assets/sample_双男主白眼狼反水.md"
+    },
+    {
+      "source": "assets/sample_大婚当街退婚.md",
+      "target": "assets/sample_大婚当街退婚.md"
+    },
+    {
+      "source": "assets/sample_婚礼翻礼簿.md",
+      "target": "assets/sample_婚礼翻礼簿.md"
+    },
+    {
+      "source": "assets/sample_婚礼退婚冷静抽身.md",
+      "target": "assets/sample_婚礼退婚冷静抽身.md"
+    },
+    {
+      "source": "assets/sample_弹幕反杀绿茶.md",
+      "target": "assets/sample_弹幕反杀绿茶.md"
+    },
+    {
+      "source": "assets/sample_身份错位婚礼整蛊.md",
+      "target": "assets/sample_身份错位婚礼整蛊.md"
+    },
+    {
+      "source": "assets/sample_退婚翻账册.md",
+      "target": "assets/sample_退婚翻账册.md"
+    },
+    {
+      "source": "assets/sample_高铁重生撕绿茶.md",
+      "target": "assets/sample_高铁重生撕绿茶.md"
+    },
+    {
+      "source": "distribution/permissions-example.grok.json",
+      "target": "permissions-example.json"
+    },
+    {
+      "source": "distribution/permissions-example.qoderwork.json",
+      "target": "permissions-example.qoderwork.json"
+    },
+    {
+      "source": "distribution/permissions-example.workbuddy.json",
+      "target": "permissions-example.workbuddy.json"
+    },
+    {
+      "source": "references/INDEX.md",
+      "target": "references/INDEX.md"
+    },
+    {
+      "source": "references/anti_lazy_hallucination.md",
+      "target": "references/anti_lazy_hallucination.md"
+    },
+    {
+      "source": "references/audit_profiles.json",
+      "target": "references/audit_profiles.json"
+    },
+    {
+      "source": "references/audit_redline.md",
+      "target": "references/audit_redline.md"
+    },
+    {
+      "source": "references/casebook.md",
+      "target": "references/casebook.md"
+    },
+    {
+      "source": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/_meta.json",
+      "target": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/写作手法.md",
+      "target": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/原文/一年只回一次家？我秒领证，他妈：捡到宝了.txt",
+      "target": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/原文/一年只回一次家？我秒领证，他妈：捡到宝了.txt"
+    },
+    {
+      "source": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/情节节点.md",
+      "target": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/拆文报告.md",
+      "target": "references/chaiku/一年只回一次家？我秒领证，他妈：捡到宝了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/_meta.json",
+      "target": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/写作手法.md",
+      "target": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/原文/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？.txt",
+      "target": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/原文/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？.txt"
+    },
+    {
+      "source": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/情节节点.md",
+      "target": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/拆文报告.md",
+      "target": "references/chaiku/不是吧？我的年上清冷人夫哥怎么突然变阴湿病娇男了？_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/_meta.json",
+      "target": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/写作手法.md",
+      "target": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/原文/临死前亲了死对头一口，不小心把情毒全怼他嘴里了.txt",
+      "target": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/原文/临死前亲了死对头一口，不小心把情毒全怼他嘴里了.txt"
+    },
+    {
+      "source": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/情节节点.md",
+      "target": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/拆文报告.md",
+      "target": "references/chaiku/临死前亲了死对头一口，不小心把情毒全怼他嘴里了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/京圈太子爷的傻媳妇_副本/_meta.json",
+      "target": "references/chaiku/京圈太子爷的傻媳妇_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/京圈太子爷的傻媳妇_副本/写作手法.md",
+      "target": "references/chaiku/京圈太子爷的傻媳妇_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/京圈太子爷的傻媳妇_副本/原文/京圈太子爷的傻媳妇.txt",
+      "target": "references/chaiku/京圈太子爷的傻媳妇_副本/原文/京圈太子爷的傻媳妇.txt"
+    },
+    {
+      "source": "references/chaiku/京圈太子爷的傻媳妇_副本/情节节点.md",
+      "target": "references/chaiku/京圈太子爷的傻媳妇_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/京圈太子爷的傻媳妇_副本/拆文报告.md",
+      "target": "references/chaiku/京圈太子爷的傻媳妇_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/从此不再为他点灯_副本/_meta.json",
+      "target": "references/chaiku/从此不再为他点灯_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/从此不再为他点灯_副本/写作手法.md",
+      "target": "references/chaiku/从此不再为他点灯_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/从此不再为他点灯_副本/原文/从此不再为他点灯.txt",
+      "target": "references/chaiku/从此不再为他点灯_副本/原文/从此不再为他点灯.txt"
+    },
+    {
+      "source": "references/chaiku/从此不再为他点灯_副本/情节节点.md",
+      "target": "references/chaiku/从此不再为他点灯_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/从此不再为他点灯_副本/拆文报告.md",
+      "target": "references/chaiku/从此不再为他点灯_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/_meta.json",
+      "target": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/写作手法.md",
+      "target": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/原文/住手！别摸我婆婆的狐狸尾巴！.txt",
+      "target": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/原文/住手！别摸我婆婆的狐狸尾巴！.txt"
+    },
+    {
+      "source": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/情节节点.md",
+      "target": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/拆文报告.md",
+      "target": "references/chaiku/住手！别摸我婆婆的狐狸尾巴！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/_meta.json",
+      "target": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/写作手法.md",
+      "target": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/原文/假千金靠咸鱼心态攻略了全员.txt",
+      "target": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/原文/假千金靠咸鱼心态攻略了全员.txt"
+    },
+    {
+      "source": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/情节节点.md",
+      "target": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/拆文报告.md",
+      "target": "references/chaiku/假千金靠咸鱼心态攻略了全员_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/_meta.json",
+      "target": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/写作手法.md",
+      "target": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/原文/兄弟入赘双胞胎白富美，结局爽了.txt",
+      "target": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/原文/兄弟入赘双胞胎白富美，结局爽了.txt"
+    },
+    {
+      "source": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/情节节点.md",
+      "target": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/拆文报告.md",
+      "target": "references/chaiku/兄弟入赘双胞胎白富美，结局爽了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/_meta.json",
+      "target": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/写作手法.md",
+      "target": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/原文/全家为假千金骗我末世来临，我信了.txt",
+      "target": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/原文/全家为假千金骗我末世来临，我信了.txt"
+    },
+    {
+      "source": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/情节节点.md",
+      "target": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/拆文报告.md",
+      "target": "references/chaiku/全家为假千金骗我末世来临，我信了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/出狱后发现妻子怀孕五个月_副本/_meta.json",
+      "target": "references/chaiku/出狱后发现妻子怀孕五个月_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/出狱后发现妻子怀孕五个月_副本/写作手法.md",
+      "target": "references/chaiku/出狱后发现妻子怀孕五个月_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/出狱后发现妻子怀孕五个月_副本/原文/出狱后发现妻子怀孕五个月.txt",
+      "target": "references/chaiku/出狱后发现妻子怀孕五个月_副本/原文/出狱后发现妻子怀孕五个月.txt"
+    },
+    {
+      "source": "references/chaiku/出狱后发现妻子怀孕五个月_副本/情节节点.md",
+      "target": "references/chaiku/出狱后发现妻子怀孕五个月_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/出狱后发现妻子怀孕五个月_副本/拆文报告.md",
+      "target": "references/chaiku/出狱后发现妻子怀孕五个月_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/_meta.json",
+      "target": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/写作手法.md",
+      "target": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/原文/分手后，和前男友在产科偶遇了！.txt",
+      "target": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/原文/分手后，和前男友在产科偶遇了！.txt"
+    },
+    {
+      "source": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/情节节点.md",
+      "target": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/拆文报告.md",
+      "target": "references/chaiku/分手后，和前男友在产科偶遇了！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/初雪终消融_副本/_meta.json",
+      "target": "references/chaiku/初雪终消融_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/初雪终消融_副本/写作手法.md",
+      "target": "references/chaiku/初雪终消融_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/初雪终消融_副本/原文/初雪终消融.txt",
+      "target": "references/chaiku/初雪终消融_副本/原文/初雪终消融.txt"
+    },
+    {
+      "source": "references/chaiku/初雪终消融_副本/情节节点.md",
+      "target": "references/chaiku/初雪终消融_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/初雪终消融_副本/拆文报告.md",
+      "target": "references/chaiku/初雪终消融_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/_meta.json",
+      "target": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/写作手法.md",
+      "target": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/原文/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴.txt",
+      "target": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/原文/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴.txt"
+    },
+    {
+      "source": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/情节节点.md",
+      "target": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/拆文报告.md",
+      "target": "references/chaiku/别说我嫉妒假千金！被八个大佬舅舅团宠只想跟美人贴贴_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/十年梦醒，余生有光_副本/_meta.json",
+      "target": "references/chaiku/十年梦醒，余生有光_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/十年梦醒，余生有光_副本/写作手法.md",
+      "target": "references/chaiku/十年梦醒，余生有光_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/十年梦醒，余生有光_副本/原文/十年梦醒，余生有光.txt",
+      "target": "references/chaiku/十年梦醒，余生有光_副本/原文/十年梦醒，余生有光.txt"
+    },
+    {
+      "source": "references/chaiku/十年梦醒，余生有光_副本/情节节点.md",
+      "target": "references/chaiku/十年梦醒，余生有光_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/十年梦醒，余生有光_副本/拆文报告.md",
+      "target": "references/chaiku/十年梦醒，余生有光_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/变成丧尸也爱你_副本/_meta.json",
+      "target": "references/chaiku/变成丧尸也爱你_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/变成丧尸也爱你_副本/写作手法.md",
+      "target": "references/chaiku/变成丧尸也爱你_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/变成丧尸也爱你_副本/原文/变成丧尸也爱你.txt",
+      "target": "references/chaiku/变成丧尸也爱你_副本/原文/变成丧尸也爱你.txt"
+    },
+    {
+      "source": "references/chaiku/变成丧尸也爱你_副本/情节节点.md",
+      "target": "references/chaiku/变成丧尸也爱你_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/变成丧尸也爱你_副本/拆文报告.md",
+      "target": "references/chaiku/变成丧尸也爱你_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/_meta.json",
+      "target": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/写作手法.md",
+      "target": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/原文/合租弟弟总把裤子落浴室，直到我也买了一件战袍.txt",
+      "target": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/原文/合租弟弟总把裤子落浴室，直到我也买了一件战袍.txt"
+    },
+    {
+      "source": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/情节节点.md",
+      "target": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/拆文报告.md",
+      "target": "references/chaiku/合租弟弟总把裤子落浴室，直到我也买了一件战袍_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/_meta.json",
+      "target": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/写作手法.md",
+      "target": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/原文/听见腹中儿子心声后，我母凭子贵了.txt",
+      "target": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/原文/听见腹中儿子心声后，我母凭子贵了.txt"
+    },
+    {
+      "source": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/情节节点.md",
+      "target": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/拆文报告.md",
+      "target": "references/chaiku/听见腹中儿子心声后，我母凭子贵了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/_meta.json",
+      "target": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/写作手法.md",
+      "target": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/原文/和冰山老公分房睡，弹幕劝我别作死.txt",
+      "target": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/原文/和冰山老公分房睡，弹幕劝我别作死.txt"
+    },
+    {
+      "source": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/情节节点.md",
+      "target": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/拆文报告.md",
+      "target": "references/chaiku/和冰山老公分房睡，弹幕劝我别作死_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/_meta.json",
+      "target": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/写作手法.md",
+      "target": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/原文/和太子爷HE后，竹马追妻火葬场了.txt",
+      "target": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/原文/和太子爷HE后，竹马追妻火葬场了.txt"
+    },
+    {
+      "source": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/情节节点.md",
+      "target": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/拆文报告.md",
+      "target": "references/chaiku/和太子爷HE后，竹马追妻火葬场了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/_meta.json",
+      "target": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/写作手法.md",
+      "target": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/原文/和闺蜜去了一次游泳馆后我怀孕了.txt",
+      "target": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/原文/和闺蜜去了一次游泳馆后我怀孕了.txt"
+    },
+    {
+      "source": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/情节节点.md",
+      "target": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/拆文报告.md",
+      "target": "references/chaiku/和闺蜜去了一次游泳馆后我怀孕了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/哥哥说他重生了，再也不要我了_副本/_meta.json",
+      "target": "references/chaiku/哥哥说他重生了，再也不要我了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/哥哥说他重生了，再也不要我了_副本/写作手法.md",
+      "target": "references/chaiku/哥哥说他重生了，再也不要我了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/哥哥说他重生了，再也不要我了_副本/原文/哥哥说他重生了，再也不要我了.txt",
+      "target": "references/chaiku/哥哥说他重生了，再也不要我了_副本/原文/哥哥说他重生了，再也不要我了.txt"
+    },
+    {
+      "source": "references/chaiku/哥哥说他重生了，再也不要我了_副本/情节节点.md",
+      "target": "references/chaiku/哥哥说他重生了，再也不要我了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/哥哥说他重生了，再也不要我了_副本/拆文报告.md",
+      "target": "references/chaiku/哥哥说他重生了，再也不要我了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/_meta.json",
+      "target": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/写作手法.md",
+      "target": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/原文/喜新厌旧要离婚？巧了，我也一样.txt",
+      "target": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/原文/喜新厌旧要离婚？巧了，我也一样.txt"
+    },
+    {
+      "source": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/情节节点.md",
+      "target": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/拆文报告.md",
+      "target": "references/chaiku/喜新厌旧要离婚？巧了，我也一样_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/_meta.json",
+      "target": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/写作手法.md",
+      "target": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/原文/大年三十，我打掉了总裁的孩子.txt",
+      "target": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/原文/大年三十，我打掉了总裁的孩子.txt"
+    },
+    {
+      "source": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/情节节点.md",
+      "target": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/拆文报告.md",
+      "target": "references/chaiku/大年三十，我打掉了总裁的孩子_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/太监小哑奴_副本/_meta.json",
+      "target": "references/chaiku/太监小哑奴_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/太监小哑奴_副本/写作手法.md",
+      "target": "references/chaiku/太监小哑奴_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/太监小哑奴_副本/原文/太监小哑奴.txt",
+      "target": "references/chaiku/太监小哑奴_副本/原文/太监小哑奴.txt"
+    },
+    {
+      "source": "references/chaiku/太监小哑奴_副本/情节节点.md",
+      "target": "references/chaiku/太监小哑奴_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/太监小哑奴_副本/拆文报告.md",
+      "target": "references/chaiku/太监小哑奴_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/她在原点_副本/_meta.json",
+      "target": "references/chaiku/她在原点_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/她在原点_副本/写作手法.md",
+      "target": "references/chaiku/她在原点_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/她在原点_副本/原文/她在原点.txt",
+      "target": "references/chaiku/她在原点_副本/原文/她在原点.txt"
+    },
+    {
+      "source": "references/chaiku/她在原点_副本/情节节点.md",
+      "target": "references/chaiku/她在原点_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/她在原点_副本/拆文报告.md",
+      "target": "references/chaiku/她在原点_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/_meta.json",
+      "target": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/写作手法.md",
+      "target": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/原文/她跟我玩矜持，我转头养了她室友.txt",
+      "target": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/原文/她跟我玩矜持，我转头养了她室友.txt"
+    },
+    {
+      "source": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/情节节点.md",
+      "target": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/拆文报告.md",
+      "target": "references/chaiku/她跟我玩矜持，我转头养了她室友_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/妻子把唯一的血清给了她的学生_副本/_meta.json",
+      "target": "references/chaiku/妻子把唯一的血清给了她的学生_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/妻子把唯一的血清给了她的学生_副本/写作手法.md",
+      "target": "references/chaiku/妻子把唯一的血清给了她的学生_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/妻子把唯一的血清给了她的学生_副本/原文/妻子把唯一的血清给了她的学生.txt",
+      "target": "references/chaiku/妻子把唯一的血清给了她的学生_副本/原文/妻子把唯一的血清给了她的学生.txt"
+    },
+    {
+      "source": "references/chaiku/妻子把唯一的血清给了她的学生_副本/情节节点.md",
+      "target": "references/chaiku/妻子把唯一的血清给了她的学生_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/妻子把唯一的血清给了她的学生_副本/拆文报告.md",
+      "target": "references/chaiku/妻子把唯一的血清给了她的学生_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/_meta.json",
+      "target": "references/chaiku/妻子的第二个手机_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/写作手法.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/剧情/README.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/剧情/README.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/剧情/情绪模块.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/剧情/情绪模块.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/剧情/故事线.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/剧情/故事线.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/剧情/散落情节.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/剧情/散落情节.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/剧情/节奏.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/剧情/节奏.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/原文/妻子的第二个手机.txt",
+      "target": "references/chaiku/妻子的第二个手机_副本/原文/妻子的第二个手机.txt"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/快速预览.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/快速预览.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/情节节点.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/拆文报告.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/文风.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/文风.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/概要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/概要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第10章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第10章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第11章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第11章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第12章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第12章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第13章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第13章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第14章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第14章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第15章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第15章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第1章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第1章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第1章_深度拆解.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第1章_深度拆解.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第2章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第2章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第2章_深度拆解.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第2章_深度拆解.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第3章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第3章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第3章_深度拆解.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第3章_深度拆解.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第4章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第4章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第5章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第5章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第6章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第6章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第7章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第7章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第8章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第8章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/章节/第9章_摘要.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/章节/第9章_摘要.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/周敏.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/周敏.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/姜宁.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/姜宁.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/沈蓉.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/沈蓉.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/角色关系.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/角色关系.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/许亦舟.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/许亦舟.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/许星星.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/许星星.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/赵临.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/赵临.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/陈默.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/陈默.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/角色/韩峥.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/角色/韩峥.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/世界观/力量体系.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/世界观/力量体系.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/世界观/地理.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/世界观/地理.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/世界观/背景设定.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/世界观/背景设定.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/世界观/金手指.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/世界观/金手指.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/势力/姜家.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/势力/姜家.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/势力/舟行商务咨询.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/势力/舟行商务咨询.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/势力/融资方.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/势力/融资方.md"
+    },
+    {
+      "source": "references/chaiku/妻子的第二个手机_副本/设定/势力/青石供应链.md",
+      "target": "references/chaiku/妻子的第二个手机_副本/设定/势力/青石供应链.md"
+    },
+    {
+      "source": "references/chaiku/婚后，我的夫君竟然是女子身_副本/_meta.json",
+      "target": "references/chaiku/婚后，我的夫君竟然是女子身_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/婚后，我的夫君竟然是女子身_副本/写作手法.md",
+      "target": "references/chaiku/婚后，我的夫君竟然是女子身_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/婚后，我的夫君竟然是女子身_副本/原文/婚后，我的夫君竟然是女子身.txt",
+      "target": "references/chaiku/婚后，我的夫君竟然是女子身_副本/原文/婚后，我的夫君竟然是女子身.txt"
+    },
+    {
+      "source": "references/chaiku/婚后，我的夫君竟然是女子身_副本/情节节点.md",
+      "target": "references/chaiku/婚后，我的夫君竟然是女子身_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/婚后，我的夫君竟然是女子身_副本/拆文报告.md",
+      "target": "references/chaiku/婚后，我的夫君竟然是女子身_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/_meta.json",
+      "target": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/写作手法.md",
+      "target": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/原文/婚礼前一天，婆婆说彩礼降到8888元.txt",
+      "target": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/原文/婚礼前一天，婆婆说彩礼降到8888元.txt"
+    },
+    {
+      "source": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/情节节点.md",
+      "target": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/拆文报告.md",
+      "target": "references/chaiku/婚礼前一天，婆婆说彩礼降到8888元_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/婚礼和你，我都不要了_副本/_meta.json",
+      "target": "references/chaiku/婚礼和你，我都不要了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/婚礼和你，我都不要了_副本/写作手法.md",
+      "target": "references/chaiku/婚礼和你，我都不要了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/婚礼和你，我都不要了_副本/原文/婚礼和你，我都不要了.txt",
+      "target": "references/chaiku/婚礼和你，我都不要了_副本/原文/婚礼和你，我都不要了.txt"
+    },
+    {
+      "source": "references/chaiku/婚礼和你，我都不要了_副本/情节节点.md",
+      "target": "references/chaiku/婚礼和你，我都不要了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/婚礼和你，我都不要了_副本/拆文报告.md",
+      "target": "references/chaiku/婚礼和你，我都不要了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/_meta.json",
+      "target": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/写作手法.md",
+      "target": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/原文/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！.txt",
+      "target": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/原文/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！.txt"
+    },
+    {
+      "source": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/情节节点.md",
+      "target": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/拆文报告.md",
+      "target": "references/chaiku/嫂子买通月嫂换子，我靠弹幕撕开亲子骗局！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/宋先生再见，婚礼继续_副本/_meta.json",
+      "target": "references/chaiku/宋先生再见，婚礼继续_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/宋先生再见，婚礼继续_副本/写作手法.md",
+      "target": "references/chaiku/宋先生再见，婚礼继续_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/宋先生再见，婚礼继续_副本/原文/宋先生再见，婚礼继续.txt",
+      "target": "references/chaiku/宋先生再见，婚礼继续_副本/原文/宋先生再见，婚礼继续.txt"
+    },
+    {
+      "source": "references/chaiku/宋先生再见，婚礼继续_副本/情节节点.md",
+      "target": "references/chaiku/宋先生再见，婚礼继续_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/宋先生再见，婚礼继续_副本/拆文报告.md",
+      "target": "references/chaiku/宋先生再见，婚礼继续_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/_meta.json",
+      "target": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/写作手法.md",
+      "target": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/原文/将我扔给校霸后，竹马后悔了.txt",
+      "target": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/原文/将我扔给校霸后，竹马后悔了.txt"
+    },
+    {
+      "source": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/情节节点.md",
+      "target": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/拆文报告.md",
+      "target": "references/chaiku/将我扔给校霸后，竹马后悔了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/废缎带与旧银链_副本/_meta.json",
+      "target": "references/chaiku/废缎带与旧银链_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/废缎带与旧银链_副本/写作手法.md",
+      "target": "references/chaiku/废缎带与旧银链_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/废缎带与旧银链_副本/原文/废缎带与旧银链.txt",
+      "target": "references/chaiku/废缎带与旧银链_副本/原文/废缎带与旧银链.txt"
+    },
+    {
+      "source": "references/chaiku/废缎带与旧银链_副本/情节节点.md",
+      "target": "references/chaiku/废缎带与旧银链_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/废缎带与旧银链_副本/拆文报告.md",
+      "target": "references/chaiku/废缎带与旧银链_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我女儿是恶毒女配_副本/_meta.json",
+      "target": "references/chaiku/弹幕说我女儿是恶毒女配_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/弹幕说我女儿是恶毒女配_副本/写作手法.md",
+      "target": "references/chaiku/弹幕说我女儿是恶毒女配_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我女儿是恶毒女配_副本/原文/弹幕说我女儿是恶毒女配.txt",
+      "target": "references/chaiku/弹幕说我女儿是恶毒女配_副本/原文/弹幕说我女儿是恶毒女配.txt"
+    },
+    {
+      "source": "references/chaiku/弹幕说我女儿是恶毒女配_副本/情节节点.md",
+      "target": "references/chaiku/弹幕说我女儿是恶毒女配_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我女儿是恶毒女配_副本/拆文报告.md",
+      "target": "references/chaiku/弹幕说我女儿是恶毒女配_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/_meta.json",
+      "target": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/写作手法.md",
+      "target": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/原文/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列.txt",
+      "target": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/原文/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列.txt"
+    },
+    {
+      "source": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/情节节点.md",
+      "target": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/拆文报告.md",
+      "target": "references/chaiku/弹幕说我是貌美炮灰，可为什么我的霸总是王总系列_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/_meta.json",
+      "target": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/写作手法.md",
+      "target": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/原文/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀.txt",
+      "target": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/原文/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀.txt"
+    },
+    {
+      "source": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/情节节点.md",
+      "target": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/拆文报告.md",
+      "target": "references/chaiku/弹幕说未婚夫和继妹要毁我上岸路！我靠弹幕成功反杀_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/_meta.json",
+      "target": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/写作手法.md",
+      "target": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/原文/强制爱霸总失忆后要和我离婚.txt",
+      "target": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/原文/强制爱霸总失忆后要和我离婚.txt"
+    },
+    {
+      "source": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/情节节点.md",
+      "target": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/拆文报告.md",
+      "target": "references/chaiku/强制爱霸总失忆后要和我离婚_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/_meta.json",
+      "target": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/写作手法.md",
+      "target": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/原文/当众说我丑后，竹马后悔疯了.txt",
+      "target": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/原文/当众说我丑后，竹马后悔疯了.txt"
+    },
+    {
+      "source": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/情节节点.md",
+      "target": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/拆文报告.md",
+      "target": "references/chaiku/当众说我丑后，竹马后悔疯了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/得知我是假千金后，我哥不装了_副本/_meta.json",
+      "target": "references/chaiku/得知我是假千金后，我哥不装了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/得知我是假千金后，我哥不装了_副本/写作手法.md",
+      "target": "references/chaiku/得知我是假千金后，我哥不装了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/得知我是假千金后，我哥不装了_副本/原文/得知我是假千金后，我哥不装了.txt",
+      "target": "references/chaiku/得知我是假千金后，我哥不装了_副本/原文/得知我是假千金后，我哥不装了.txt"
+    },
+    {
+      "source": "references/chaiku/得知我是假千金后，我哥不装了_副本/情节节点.md",
+      "target": "references/chaiku/得知我是假千金后，我哥不装了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/得知我是假千金后，我哥不装了_副本/拆文报告.md",
+      "target": "references/chaiku/得知我是假千金后，我哥不装了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/心声炸了，金主疯了！_副本/_meta.json",
+      "target": "references/chaiku/心声炸了，金主疯了！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/心声炸了，金主疯了！_副本/写作手法.md",
+      "target": "references/chaiku/心声炸了，金主疯了！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/心声炸了，金主疯了！_副本/原文/心声炸了，金主疯了！.txt",
+      "target": "references/chaiku/心声炸了，金主疯了！_副本/原文/心声炸了，金主疯了！.txt"
+    },
+    {
+      "source": "references/chaiku/心声炸了，金主疯了！_副本/情节节点.md",
+      "target": "references/chaiku/心声炸了，金主疯了！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/心声炸了，金主疯了！_副本/拆文报告.md",
+      "target": "references/chaiku/心声炸了，金主疯了！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/_meta.json",
+      "target": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/写作手法.md",
+      "target": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/原文/怀孕后，嫂子送我换子如意牌.txt",
+      "target": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/原文/怀孕后，嫂子送我换子如意牌.txt"
+    },
+    {
+      "source": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/情节节点.md",
+      "target": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/拆文报告.md",
+      "target": "references/chaiku/怀孕后，嫂子送我换子如意牌_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/恶毒女配走到大结局后_副本/_meta.json",
+      "target": "references/chaiku/恶毒女配走到大结局后_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/恶毒女配走到大结局后_副本/写作手法.md",
+      "target": "references/chaiku/恶毒女配走到大结局后_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/恶毒女配走到大结局后_副本/原文/恶毒女配走到大结局后.txt",
+      "target": "references/chaiku/恶毒女配走到大结局后_副本/原文/恶毒女配走到大结局后.txt"
+    },
+    {
+      "source": "references/chaiku/恶毒女配走到大结局后_副本/情节节点.md",
+      "target": "references/chaiku/恶毒女配走到大结局后_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/恶毒女配走到大结局后_副本/拆文报告.md",
+      "target": "references/chaiku/恶毒女配走到大结局后_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我京圈太子爷，有点绷不住了_副本/_meta.json",
+      "target": "references/chaiku/我京圈太子爷，有点绷不住了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我京圈太子爷，有点绷不住了_副本/写作手法.md",
+      "target": "references/chaiku/我京圈太子爷，有点绷不住了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我京圈太子爷，有点绷不住了_副本/原文/我京圈太子爷，有点绷不住了.txt",
+      "target": "references/chaiku/我京圈太子爷，有点绷不住了_副本/原文/我京圈太子爷，有点绷不住了.txt"
+    },
+    {
+      "source": "references/chaiku/我京圈太子爷，有点绷不住了_副本/情节节点.md",
+      "target": "references/chaiku/我京圈太子爷，有点绷不住了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我京圈太子爷，有点绷不住了_副本/拆文报告.md",
+      "target": "references/chaiku/我京圈太子爷，有点绷不住了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我养的肯定是我的亲儿子_副本/_meta.json",
+      "target": "references/chaiku/我养的肯定是我的亲儿子_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我养的肯定是我的亲儿子_副本/写作手法.md",
+      "target": "references/chaiku/我养的肯定是我的亲儿子_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我养的肯定是我的亲儿子_副本/原文/我养的肯定是我的亲儿子.txt",
+      "target": "references/chaiku/我养的肯定是我的亲儿子_副本/原文/我养的肯定是我的亲儿子.txt"
+    },
+    {
+      "source": "references/chaiku/我养的肯定是我的亲儿子_副本/情节节点.md",
+      "target": "references/chaiku/我养的肯定是我的亲儿子_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我养的肯定是我的亲儿子_副本/拆文报告.md",
+      "target": "references/chaiku/我养的肯定是我的亲儿子_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我变成丧尸后，妻子后悔了_副本/_meta.json",
+      "target": "references/chaiku/我变成丧尸后，妻子后悔了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我变成丧尸后，妻子后悔了_副本/写作手法.md",
+      "target": "references/chaiku/我变成丧尸后，妻子后悔了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我变成丧尸后，妻子后悔了_副本/原文/我变成丧尸后，妻子后悔了.txt",
+      "target": "references/chaiku/我变成丧尸后，妻子后悔了_副本/原文/我变成丧尸后，妻子后悔了.txt"
+    },
+    {
+      "source": "references/chaiku/我变成丧尸后，妻子后悔了_副本/情节节点.md",
+      "target": "references/chaiku/我变成丧尸后，妻子后悔了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我变成丧尸后，妻子后悔了_副本/拆文报告.md",
+      "target": "references/chaiku/我变成丧尸后，妻子后悔了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我哥将发给小三的微信误发给我后_副本/_meta.json",
+      "target": "references/chaiku/我哥将发给小三的微信误发给我后_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我哥将发给小三的微信误发给我后_副本/写作手法.md",
+      "target": "references/chaiku/我哥将发给小三的微信误发给我后_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我哥将发给小三的微信误发给我后_副本/原文/我哥将发给小三的微信误发给我后.txt",
+      "target": "references/chaiku/我哥将发给小三的微信误发给我后_副本/原文/我哥将发给小三的微信误发给我后.txt"
+    },
+    {
+      "source": "references/chaiku/我哥将发给小三的微信误发给我后_副本/情节节点.md",
+      "target": "references/chaiku/我哥将发给小三的微信误发给我后_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我哥将发给小三的微信误发给我后_副本/拆文报告.md",
+      "target": "references/chaiku/我哥将发给小三的微信误发给我后_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/_meta.json",
+      "target": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/写作手法.md",
+      "target": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/原文/我把你当好兄弟，你把我当老婆？.txt",
+      "target": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/原文/我把你当好兄弟，你把我当老婆？.txt"
+    },
+    {
+      "source": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/情节节点.md",
+      "target": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/拆文报告.md",
+      "target": "references/chaiku/我把你当好兄弟，你把我当老婆？_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/_meta.json",
+      "target": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/写作手法.md",
+      "target": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/原文/我把忧郁冷漠的男主气成炮仗了.txt",
+      "target": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/原文/我把忧郁冷漠的男主气成炮仗了.txt"
+    },
+    {
+      "source": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/情节节点.md",
+      "target": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/拆文报告.md",
+      "target": "references/chaiku/我把忧郁冷漠的男主气成炮仗了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/_meta.json",
+      "target": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/写作手法.md",
+      "target": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/原文/我拿出行车记录仪，妻子跪地求我.txt",
+      "target": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/原文/我拿出行车记录仪，妻子跪地求我.txt"
+    },
+    {
+      "source": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/情节节点.md",
+      "target": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/拆文报告.md",
+      "target": "references/chaiku/我拿出行车记录仪，妻子跪地求我_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我是家里最笨的孩子_副本/_meta.json",
+      "target": "references/chaiku/我是家里最笨的孩子_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我是家里最笨的孩子_副本/写作手法.md",
+      "target": "references/chaiku/我是家里最笨的孩子_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我是家里最笨的孩子_副本/原文/我是家里最笨的孩子.txt",
+      "target": "references/chaiku/我是家里最笨的孩子_副本/原文/我是家里最笨的孩子.txt"
+    },
+    {
+      "source": "references/chaiku/我是家里最笨的孩子_副本/情节节点.md",
+      "target": "references/chaiku/我是家里最笨的孩子_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我是家里最笨的孩子_副本/拆文报告.md",
+      "target": "references/chaiku/我是家里最笨的孩子_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我是阴郁反派的早死亲妹_副本/_meta.json",
+      "target": "references/chaiku/我是阴郁反派的早死亲妹_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我是阴郁反派的早死亲妹_副本/写作手法.md",
+      "target": "references/chaiku/我是阴郁反派的早死亲妹_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我是阴郁反派的早死亲妹_副本/原文/我是阴郁反派的早死亲妹.txt",
+      "target": "references/chaiku/我是阴郁反派的早死亲妹_副本/原文/我是阴郁反派的早死亲妹.txt"
+    },
+    {
+      "source": "references/chaiku/我是阴郁反派的早死亲妹_副本/情节节点.md",
+      "target": "references/chaiku/我是阴郁反派的早死亲妹_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我是阴郁反派的早死亲妹_副本/拆文报告.md",
+      "target": "references/chaiku/我是阴郁反派的早死亲妹_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/_meta.json",
+      "target": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/写作手法.md",
+      "target": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/原文/我没参加高考，你偷谁的清华通知书.txt",
+      "target": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/原文/我没参加高考，你偷谁的清华通知书.txt"
+    },
+    {
+      "source": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/情节节点.md",
+      "target": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/拆文报告.md",
+      "target": "references/chaiku/我没参加高考，你偷谁的清华通知书_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我的傻子老婆！_副本/_meta.json",
+      "target": "references/chaiku/我的傻子老婆！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我的傻子老婆！_副本/写作手法.md",
+      "target": "references/chaiku/我的傻子老婆！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我的傻子老婆！_副本/原文/我的傻子老婆！.txt",
+      "target": "references/chaiku/我的傻子老婆！_副本/原文/我的傻子老婆！.txt"
+    },
+    {
+      "source": "references/chaiku/我的傻子老婆！_副本/情节节点.md",
+      "target": "references/chaiku/我的傻子老婆！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我的傻子老婆！_副本/拆文报告.md",
+      "target": "references/chaiku/我的傻子老婆！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/_meta.json",
+      "target": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/写作手法.md",
+      "target": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/原文/我的妻子，是我用不光彩的手段勾来的.txt",
+      "target": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/原文/我的妻子，是我用不光彩的手段勾来的.txt"
+    },
+    {
+      "source": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/情节节点.md",
+      "target": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/拆文报告.md",
+      "target": "references/chaiku/我的妻子，是我用不光彩的手段勾来的_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我的月亮，请你高悬_副本/_meta.json",
+      "target": "references/chaiku/我的月亮，请你高悬_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我的月亮，请你高悬_副本/写作手法.md",
+      "target": "references/chaiku/我的月亮，请你高悬_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我的月亮，请你高悬_副本/原文/我的月亮，请你高悬.txt",
+      "target": "references/chaiku/我的月亮，请你高悬_副本/原文/我的月亮，请你高悬.txt"
+    },
+    {
+      "source": "references/chaiku/我的月亮，请你高悬_副本/情节节点.md",
+      "target": "references/chaiku/我的月亮，请你高悬_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我的月亮，请你高悬_副本/拆文报告.md",
+      "target": "references/chaiku/我的月亮，请你高悬_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/我问男友过年初几来，他回我1_副本/_meta.json",
+      "target": "references/chaiku/我问男友过年初几来，他回我1_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/我问男友过年初几来，他回我1_副本/写作手法.md",
+      "target": "references/chaiku/我问男友过年初几来，他回我1_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/我问男友过年初几来，他回我1_副本/原文/我问男友过年初几来，他回我1.txt",
+      "target": "references/chaiku/我问男友过年初几来，他回我1_副本/原文/我问男友过年初几来，他回我1.txt"
+    },
+    {
+      "source": "references/chaiku/我问男友过年初几来，他回我1_副本/情节节点.md",
+      "target": "references/chaiku/我问男友过年初几来，他回我1_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/我问男友过年初几来，他回我1_副本/拆文报告.md",
+      "target": "references/chaiku/我问男友过年初几来，他回我1_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/_meta.json",
+      "target": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/写作手法.md",
+      "target": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/原文/拆迁款全给了大姐，我定居澳洲，全家傻眼了.txt",
+      "target": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/原文/拆迁款全给了大姐，我定居澳洲，全家傻眼了.txt"
+    },
+    {
+      "source": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/情节节点.md",
+      "target": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/拆文报告.md",
+      "target": "references/chaiku/拆迁款全给了大姐，我定居澳洲，全家傻眼了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/_meta.json",
+      "target": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/写作手法.md",
+      "target": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/原文/拾金不昧后污蔑我偷钱的贫困生悔疯了.txt",
+      "target": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/原文/拾金不昧后污蔑我偷钱的贫困生悔疯了.txt"
+    },
+    {
+      "source": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/情节节点.md",
+      "target": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/拆文报告.md",
+      "target": "references/chaiku/拾金不昧后污蔑我偷钱的贫困生悔疯了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/捞女品格_副本/_meta.json",
+      "target": "references/chaiku/捞女品格_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/捞女品格_副本/写作手法.md",
+      "target": "references/chaiku/捞女品格_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/捞女品格_副本/原文/捞女品格.txt",
+      "target": "references/chaiku/捞女品格_副本/原文/捞女品格.txt"
+    },
+    {
+      "source": "references/chaiku/捞女品格_副本/情节节点.md",
+      "target": "references/chaiku/捞女品格_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/捞女品格_副本/拆文报告.md",
+      "target": "references/chaiku/捞女品格_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/探秘749局的秘密_副本/_meta.json",
+      "target": "references/chaiku/探秘749局的秘密_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/探秘749局的秘密_副本/写作手法.md",
+      "target": "references/chaiku/探秘749局的秘密_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/探秘749局的秘密_副本/原文/探秘749局的秘密.txt",
+      "target": "references/chaiku/探秘749局的秘密_副本/原文/探秘749局的秘密.txt"
+    },
+    {
+      "source": "references/chaiku/探秘749局的秘密_副本/情节节点.md",
+      "target": "references/chaiku/探秘749局的秘密_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/探秘749局的秘密_副本/拆文报告.md",
+      "target": "references/chaiku/探秘749局的秘密_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/晚风不渡，旧情人_副本/_meta.json",
+      "target": "references/chaiku/晚风不渡，旧情人_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/晚风不渡，旧情人_副本/写作手法.md",
+      "target": "references/chaiku/晚风不渡，旧情人_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/晚风不渡，旧情人_副本/原文/晚风不渡，旧情人.txt",
+      "target": "references/chaiku/晚风不渡，旧情人_副本/原文/晚风不渡，旧情人.txt"
+    },
+    {
+      "source": "references/chaiku/晚风不渡，旧情人_副本/情节节点.md",
+      "target": "references/chaiku/晚风不渡，旧情人_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/晚风不渡，旧情人_副本/拆文报告.md",
+      "target": "references/chaiku/晚风不渡，旧情人_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/_meta.json",
+      "target": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/写作手法.md",
+      "target": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/原文/有个爱囤货的老爸，高温末世我躺平.txt",
+      "target": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/原文/有个爱囤货的老爸，高温末世我躺平.txt"
+    },
+    {
+      "source": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/情节节点.md",
+      "target": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/拆文报告.md",
+      "target": "references/chaiku/有个爱囤货的老爸，高温末世我躺平_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/_meta.json",
+      "target": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/写作手法.md",
+      "target": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/原文/未婚夫联合青梅毁我，我靠弹幕让他们自作自受.txt",
+      "target": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/原文/未婚夫联合青梅毁我，我靠弹幕让他们自作自受.txt"
+    },
+    {
+      "source": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/情节节点.md",
+      "target": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/拆文报告.md",
+      "target": "references/chaiku/未婚夫联合青梅毁我，我靠弹幕让他们自作自受_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/_meta.json",
+      "target": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/写作手法.md",
+      "target": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/原文/未婚妻为绿茶男误一小时，我转头三十秒就换人娶.txt",
+      "target": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/原文/未婚妻为绿茶男误一小时，我转头三十秒就换人娶.txt"
+    },
+    {
+      "source": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/情节节点.md",
+      "target": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/拆文报告.md",
+      "target": "references/chaiku/未婚妻为绿茶男误一小时，我转头三十秒就换人娶_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/_meta.json",
+      "target": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/写作手法.md",
+      "target": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/原文/未婚妻被保姆偷换后，我偷偷换回来了.txt",
+      "target": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/原文/未婚妻被保姆偷换后，我偷偷换回来了.txt"
+    },
+    {
+      "source": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/情节节点.md",
+      "target": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/拆文报告.md",
+      "target": "references/chaiku/未婚妻被保姆偷换后，我偷偷换回来了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/_meta.json",
+      "target": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/写作手法.md",
+      "target": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/原文/末世圣母女主让我救人？我反手把她推向了丧尸潮！.txt",
+      "target": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/原文/末世圣母女主让我救人？我反手把她推向了丧尸潮！.txt"
+    },
+    {
+      "source": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/情节节点.md",
+      "target": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/拆文报告.md",
+      "target": "references/chaiku/末世圣母女主让我救人？我反手把她推向了丧尸潮！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/_meta.json",
+      "target": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/写作手法.md",
+      "target": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/原文/末日降临人人都有系统，我不激活系统只老实囤物资.txt",
+      "target": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/原文/末日降临人人都有系统，我不激活系统只老实囤物资.txt"
+    },
+    {
+      "source": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/情节节点.md",
+      "target": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/拆文报告.md",
+      "target": "references/chaiku/末日降临人人都有系统，我不激活系统只老实囤物资_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/_meta.json",
+      "target": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/写作手法.md",
+      "target": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/原文/汉子茶想上位，但白月光人美心黑.txt",
+      "target": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/原文/汉子茶想上位，但白月光人美心黑.txt"
+    },
+    {
+      "source": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/情节节点.md",
+      "target": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/拆文报告.md",
+      "target": "references/chaiku/汉子茶想上位，但白月光人美心黑_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/深夜自救_副本/_meta.json",
+      "target": "references/chaiku/深夜自救_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/深夜自救_副本/写作手法.md",
+      "target": "references/chaiku/深夜自救_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/深夜自救_副本/原文/深夜自救.txt",
+      "target": "references/chaiku/深夜自救_副本/原文/深夜自救.txt"
+    },
+    {
+      "source": "references/chaiku/深夜自救_副本/情节节点.md",
+      "target": "references/chaiku/深夜自救_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/深夜自救_副本/拆文报告.md",
+      "target": "references/chaiku/深夜自救_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/男朋友的房东_副本/_meta.json",
+      "target": "references/chaiku/男朋友的房东_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/男朋友的房东_副本/写作手法.md",
+      "target": "references/chaiku/男朋友的房东_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/男朋友的房东_副本/原文/男朋友的房东.txt",
+      "target": "references/chaiku/男朋友的房东_副本/原文/男朋友的房东.txt"
+    },
+    {
+      "source": "references/chaiku/男朋友的房东_副本/情节节点.md",
+      "target": "references/chaiku/男朋友的房东_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/男朋友的房东_副本/拆文报告.md",
+      "target": "references/chaiku/男朋友的房东_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/白月光与白眼狼_副本/_meta.json",
+      "target": "references/chaiku/白月光与白眼狼_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/白月光与白眼狼_副本/写作手法.md",
+      "target": "references/chaiku/白月光与白眼狼_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/白月光与白眼狼_副本/原文/白月光与白眼狼.txt",
+      "target": "references/chaiku/白月光与白眼狼_副本/原文/白月光与白眼狼.txt"
+    },
+    {
+      "source": "references/chaiku/白月光与白眼狼_副本/情节节点.md",
+      "target": "references/chaiku/白月光与白眼狼_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/白月光与白眼狼_副本/拆文报告.md",
+      "target": "references/chaiku/白月光与白眼狼_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/_meta.json",
+      "target": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/写作手法.md",
+      "target": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/原文/白月光回来后，我怀孕带球跑了！.txt",
+      "target": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/原文/白月光回来后，我怀孕带球跑了！.txt"
+    },
+    {
+      "source": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/情节节点.md",
+      "target": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/拆文报告.md",
+      "target": "references/chaiku/白月光回来后，我怀孕带球跑了！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/_meta.json",
+      "target": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/写作手法.md",
+      "target": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/原文/看上支教老师了，怎么让他当我老公？.txt",
+      "target": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/原文/看上支教老师了，怎么让他当我老公？.txt"
+    },
+    {
+      "source": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/情节节点.md",
+      "target": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/拆文报告.md",
+      "target": "references/chaiku/看上支教老师了，怎么让他当我老公？_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/真千金装失忆后，全家悔疯了_副本/_meta.json",
+      "target": "references/chaiku/真千金装失忆后，全家悔疯了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/真千金装失忆后，全家悔疯了_副本/写作手法.md",
+      "target": "references/chaiku/真千金装失忆后，全家悔疯了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/真千金装失忆后，全家悔疯了_副本/原文/真千金装失忆后，全家悔疯了.txt",
+      "target": "references/chaiku/真千金装失忆后，全家悔疯了_副本/原文/真千金装失忆后，全家悔疯了.txt"
+    },
+    {
+      "source": "references/chaiku/真千金装失忆后，全家悔疯了_副本/情节节点.md",
+      "target": "references/chaiku/真千金装失忆后，全家悔疯了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/真千金装失忆后，全家悔疯了_副本/拆文报告.md",
+      "target": "references/chaiku/真千金装失忆后，全家悔疯了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/_meta.json",
+      "target": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/写作手法.md",
+      "target": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/原文/社恐的我，被病娇盯上后直接躺平53.txt",
+      "target": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/原文/社恐的我，被病娇盯上后直接躺平53.txt"
+    },
+    {
+      "source": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/情节节点.md",
+      "target": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/拆文报告.md",
+      "target": "references/chaiku/社恐的我，被病娇盯上后直接躺平53_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/_meta.json",
+      "target": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/写作手法.md",
+      "target": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/原文/社畜变千金后，只认钱权不认亲情.txt",
+      "target": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/原文/社畜变千金后，只认钱权不认亲情.txt"
+    },
+    {
+      "source": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/情节节点.md",
+      "target": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/拆文报告.md",
+      "target": "references/chaiku/社畜变千金后，只认钱权不认亲情_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/离婚夜怀崽，他急疯了_副本/_meta.json",
+      "target": "references/chaiku/离婚夜怀崽，他急疯了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/离婚夜怀崽，他急疯了_副本/写作手法.md",
+      "target": "references/chaiku/离婚夜怀崽，他急疯了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/离婚夜怀崽，他急疯了_副本/原文/离婚夜怀崽，他急疯了.txt",
+      "target": "references/chaiku/离婚夜怀崽，他急疯了_副本/原文/离婚夜怀崽，他急疯了.txt"
+    },
+    {
+      "source": "references/chaiku/离婚夜怀崽，他急疯了_副本/情节节点.md",
+      "target": "references/chaiku/离婚夜怀崽，他急疯了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/离婚夜怀崽，他急疯了_副本/拆文报告.md",
+      "target": "references/chaiku/离婚夜怀崽，他急疯了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/竹马他玩脱了_副本/_meta.json",
+      "target": "references/chaiku/竹马他玩脱了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/竹马他玩脱了_副本/写作手法.md",
+      "target": "references/chaiku/竹马他玩脱了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/竹马他玩脱了_副本/原文/竹马他玩脱了.txt",
+      "target": "references/chaiku/竹马他玩脱了_副本/原文/竹马他玩脱了.txt"
+    },
+    {
+      "source": "references/chaiku/竹马他玩脱了_副本/情节节点.md",
+      "target": "references/chaiku/竹马他玩脱了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/竹马他玩脱了_副本/拆文报告.md",
+      "target": "references/chaiku/竹马他玩脱了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/终是冬暮，雪覆情书_副本/_meta.json",
+      "target": "references/chaiku/终是冬暮，雪覆情书_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/终是冬暮，雪覆情书_副本/写作手法.md",
+      "target": "references/chaiku/终是冬暮，雪覆情书_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/终是冬暮，雪覆情书_副本/原文/终是冬暮，雪覆情书.txt",
+      "target": "references/chaiku/终是冬暮，雪覆情书_副本/原文/终是冬暮，雪覆情书.txt"
+    },
+    {
+      "source": "references/chaiku/终是冬暮，雪覆情书_副本/情节节点.md",
+      "target": "references/chaiku/终是冬暮，雪覆情书_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/终是冬暮，雪覆情书_副本/拆文报告.md",
+      "target": "references/chaiku/终是冬暮，雪覆情书_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/_meta.json",
+      "target": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/写作手法.md",
+      "target": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/原文/老公把工资卡给嫂子后，我不拦了.txt",
+      "target": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/原文/老公把工资卡给嫂子后，我不拦了.txt"
+    },
+    {
+      "source": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/情节节点.md",
+      "target": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/拆文报告.md",
+      "target": "references/chaiku/老公把工资卡给嫂子后，我不拦了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/老公的考验_副本/_meta.json",
+      "target": "references/chaiku/老公的考验_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/老公的考验_副本/写作手法.md",
+      "target": "references/chaiku/老公的考验_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/老公的考验_副本/原文/老公的考验.txt",
+      "target": "references/chaiku/老公的考验_副本/原文/老公的考验.txt"
+    },
+    {
+      "source": "references/chaiku/老公的考验_副本/情节节点.md",
+      "target": "references/chaiku/老公的考验_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/老公的考验_副本/拆文报告.md",
+      "target": "references/chaiku/老公的考验_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/自己的老婆自己养_副本/_meta.json",
+      "target": "references/chaiku/自己的老婆自己养_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/自己的老婆自己养_副本/写作手法.md",
+      "target": "references/chaiku/自己的老婆自己养_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/自己的老婆自己养_副本/原文/自己的老婆自己养.txt",
+      "target": "references/chaiku/自己的老婆自己养_副本/原文/自己的老婆自己养.txt"
+    },
+    {
+      "source": "references/chaiku/自己的老婆自己养_副本/情节节点.md",
+      "target": "references/chaiku/自己的老婆自己养_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/自己的老婆自己养_副本/拆文报告.md",
+      "target": "references/chaiku/自己的老婆自己养_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/_meta.json",
+      "target": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/写作手法.md",
+      "target": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/原文/舍友骑坏豪车让我背锅，可车主是我亲哥.txt",
+      "target": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/原文/舍友骑坏豪车让我背锅，可车主是我亲哥.txt"
+    },
+    {
+      "source": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/情节节点.md",
+      "target": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/拆文报告.md",
+      "target": "references/chaiku/舍友骑坏豪车让我背锅，可车主是我亲哥_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/虐文女主长了嘴_副本/_meta.json",
+      "target": "references/chaiku/虐文女主长了嘴_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/虐文女主长了嘴_副本/写作手法.md",
+      "target": "references/chaiku/虐文女主长了嘴_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/虐文女主长了嘴_副本/原文/虐文女主长了嘴.txt",
+      "target": "references/chaiku/虐文女主长了嘴_副本/原文/虐文女主长了嘴.txt"
+    },
+    {
+      "source": "references/chaiku/虐文女主长了嘴_副本/情节节点.md",
+      "target": "references/chaiku/虐文女主长了嘴_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/虐文女主长了嘴_副本/拆文报告.md",
+      "target": "references/chaiku/虐文女主长了嘴_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/虚荣的善事_副本/_meta.json",
+      "target": "references/chaiku/虚荣的善事_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/虚荣的善事_副本/写作手法.md",
+      "target": "references/chaiku/虚荣的善事_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/虚荣的善事_副本/原文/虚荣的善事.txt",
+      "target": "references/chaiku/虚荣的善事_副本/原文/虚荣的善事.txt"
+    },
+    {
+      "source": "references/chaiku/虚荣的善事_副本/情节节点.md",
+      "target": "references/chaiku/虚荣的善事_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/虚荣的善事_副本/拆文报告.md",
+      "target": "references/chaiku/虚荣的善事_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/_meta.json",
+      "target": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/写作手法.md",
+      "target": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/原文/说我要和假千金雌竞？我可是护姐狂人！.txt",
+      "target": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/原文/说我要和假千金雌竞？我可是护姐狂人！.txt"
+    },
+    {
+      "source": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/情节节点.md",
+      "target": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/拆文报告.md",
+      "target": "references/chaiku/说我要和假千金雌竞？我可是护姐狂人！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/_meta.json",
+      "target": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/写作手法.md",
+      "target": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/原文/贵妃拿死婴换我皇儿，我靠读心让她诛九族！.txt",
+      "target": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/原文/贵妃拿死婴换我皇儿，我靠读心让她诛九族！.txt"
+    },
+    {
+      "source": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/情节节点.md",
+      "target": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/拆文报告.md",
+      "target": "references/chaiku/贵妃拿死婴换我皇儿，我靠读心让她诛九族！_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/_meta.json",
+      "target": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/写作手法.md",
+      "target": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/原文/跟岳父跑路后，她们母女俩疯了.txt",
+      "target": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/原文/跟岳父跑路后，她们母女俩疯了.txt"
+    },
+    {
+      "source": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/情节节点.md",
+      "target": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/拆文报告.md",
+      "target": "references/chaiku/跟岳父跑路后，她们母女俩疯了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/这婚我就不结了_副本/_meta.json",
+      "target": "references/chaiku/这婚我就不结了_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/这婚我就不结了_副本/写作手法.md",
+      "target": "references/chaiku/这婚我就不结了_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/这婚我就不结了_副本/原文/这婚我就不结了.txt",
+      "target": "references/chaiku/这婚我就不结了_副本/原文/这婚我就不结了.txt"
+    },
+    {
+      "source": "references/chaiku/这婚我就不结了_副本/情节节点.md",
+      "target": "references/chaiku/这婚我就不结了_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/这婚我就不结了_副本/拆文报告.md",
+      "target": "references/chaiku/这婚我就不结了_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/迟迟长大_副本/_meta.json",
+      "target": "references/chaiku/迟迟长大_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/迟迟长大_副本/写作手法.md",
+      "target": "references/chaiku/迟迟长大_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/迟迟长大_副本/原文/迟迟长大.txt",
+      "target": "references/chaiku/迟迟长大_副本/原文/迟迟长大.txt"
+    },
+    {
+      "source": "references/chaiku/迟迟长大_副本/情节节点.md",
+      "target": "references/chaiku/迟迟长大_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/迟迟长大_副本/拆文报告.md",
+      "target": "references/chaiku/迟迟长大_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/_meta.json",
+      "target": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/写作手法.md",
+      "target": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/原文/邻居男神来我的网店下单性感睡衣.txt",
+      "target": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/原文/邻居男神来我的网店下单性感睡衣.txt"
+    },
+    {
+      "source": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/情节节点.md",
+      "target": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/拆文报告.md",
+      "target": "references/chaiku/邻居男神来我的网店下单性感睡衣_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/_meta.json",
+      "target": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/写作手法.md",
+      "target": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/原文/重回高考路上，不救人后，我考上了清北.txt",
+      "target": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/原文/重回高考路上，不救人后，我考上了清北.txt"
+    },
+    {
+      "source": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/情节节点.md",
+      "target": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/拆文报告.md",
+      "target": "references/chaiku/重回高考路上，不救人后，我考上了清北_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/_meta.json",
+      "target": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/写作手法.md",
+      "target": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/原文/闺蜜哥哥，对我上瘾了怎么办.txt",
+      "target": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/原文/闺蜜哥哥，对我上瘾了怎么办.txt"
+    },
+    {
+      "source": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/情节节点.md",
+      "target": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/拆文报告.md",
+      "target": "references/chaiku/闺蜜哥哥，对我上瘾了怎么办_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/_meta.json",
+      "target": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/写作手法.md",
+      "target": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/原文/闺蜜家拆迁，她想借我老公领证.txt",
+      "target": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/原文/闺蜜家拆迁，她想借我老公领证.txt"
+    },
+    {
+      "source": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/情节节点.md",
+      "target": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/拆文报告.md",
+      "target": "references/chaiku/闺蜜家拆迁，她想借我老公领证_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/首长老公要假离婚我秒速签字_副本/_meta.json",
+      "target": "references/chaiku/首长老公要假离婚我秒速签字_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/首长老公要假离婚我秒速签字_副本/写作手法.md",
+      "target": "references/chaiku/首长老公要假离婚我秒速签字_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/首长老公要假离婚我秒速签字_副本/原文/首长老公要假离婚我秒速签字.txt",
+      "target": "references/chaiku/首长老公要假离婚我秒速签字_副本/原文/首长老公要假离婚我秒速签字.txt"
+    },
+    {
+      "source": "references/chaiku/首长老公要假离婚我秒速签字_副本/情节节点.md",
+      "target": "references/chaiku/首长老公要假离婚我秒速签字_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/首长老公要假离婚我秒速签字_副本/拆文报告.md",
+      "target": "references/chaiku/首长老公要假离婚我秒速签字_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/_meta.json",
+      "target": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/写作手法.md",
+      "target": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/原文/高温末世，我送人淡如菊的老公去死.txt",
+      "target": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/原文/高温末世，我送人淡如菊的老公去死.txt"
+    },
+    {
+      "source": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/情节节点.md",
+      "target": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/拆文报告.md",
+      "target": "references/chaiku/高温末世，我送人淡如菊的老公去死_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/_meta.json",
+      "target": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/_meta.json"
+    },
+    {
+      "source": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/写作手法.md",
+      "target": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/写作手法.md"
+    },
+    {
+      "source": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/原文/高考状元被顶替，可我报的是军校呀.txt",
+      "target": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/原文/高考状元被顶替，可我报的是军校呀.txt"
+    },
+    {
+      "source": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/情节节点.md",
+      "target": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/情节节点.md"
+    },
+    {
+      "source": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/拆文报告.md",
+      "target": "references/chaiku/高考状元被顶替，可我报的是军校呀_副本/拆文报告.md"
+    },
+    {
+      "source": "references/chaiku_index.md",
+      "target": "references/chaiku_index.md"
+    },
+    {
+      "source": "references/chaiku_meta_schema.md",
+      "target": "references/chaiku_meta_schema.md"
+    },
+    {
+      "source": "references/chaiku_pipeline.md",
+      "target": "references/chaiku_pipeline.md"
+    },
+    {
+      "source": "references/chaiku_retrieval.md",
+      "target": "references/chaiku_retrieval.md"
+    },
+    {
+      "source": "references/chaiku_频向路由表.md",
+      "target": "references/chaiku_频向路由表.md"
+    },
+    {
+      "source": "references/deai_methods.md",
+      "target": "references/deai_methods.md"
+    },
+    {
+      "source": "references/dianzhong_女频短篇.md",
+      "target": "references/dianzhong_女频短篇.md"
+    },
+    {
+      "source": "references/dianzhong_婚恋背叛线拆解.md",
+      "target": "references/dianzhong_婚恋背叛线拆解.md"
+    },
+    {
+      "source": "references/dianzhong_开头拆解_代表作.md",
+      "target": "references/dianzhong_开头拆解_代表作.md"
+    },
+    {
+      "source": "references/dianzhong_开头拆解_续篇.md",
+      "target": "references/dianzhong_开头拆解_续篇.md"
+    },
+    {
+      "source": "references/dianzhong_扫榜报告.md",
+      "target": "references/dianzhong_扫榜报告.md"
+    },
+    {
+      "source": "references/dianzhong_男频短篇.md",
+      "target": "references/dianzhong_男频短篇.md"
+    },
+    {
+      "source": "references/emotion_targets.md",
+      "target": "references/emotion_targets.md"
+    },
+    {
+      "source": "references/genre_styles/世情打脸.md",
+      "target": "references/genre_styles/世情打脸.md"
+    },
+    {
+      "source": "references/genre_styles/假千金团宠.md",
+      "target": "references/genre_styles/假千金团宠.md"
+    },
+    {
+      "source": "references/genre_styles/双男主.md",
+      "target": "references/genre_styles/双男主.md"
+    },
+    {
+      "source": "references/genre_styles/复仇打脸.md",
+      "target": "references/genre_styles/复仇打脸.md"
+    },
+    {
+      "source": "references/genre_styles/宅斗宫斗.md",
+      "target": "references/genre_styles/宅斗宫斗.md"
+    },
+    {
+      "source": "references/genre_styles/总裁豪门.md",
+      "target": "references/genre_styles/总裁豪门.md"
+    },
+    {
+      "source": "references/genre_styles/悬疑.md",
+      "target": "references/genre_styles/悬疑.md"
+    },
+    {
+      "source": "references/genre_styles/民俗怪谈.md",
+      "target": "references/genre_styles/民俗怪谈.md"
+    },
+    {
+      "source": "references/genre_styles/沙雕脑洞.md",
+      "target": "references/genre_styles/沙雕脑洞.md"
+    },
+    {
+      "source": "references/genre_styles/甜宠.md",
+      "target": "references/genre_styles/甜宠.md"
+    },
+    {
+      "source": "references/genre_styles/追妻火葬场.md",
+      "target": "references/genre_styles/追妻火葬场.md"
+    },
+    {
+      "source": "references/hooks.md",
+      "target": "references/hooks.md"
+    },
+    {
+      "source": "references/market_scan_protocol.md",
+      "target": "references/market_scan_protocol.md"
+    },
+    {
+      "source": "references/pacing_conflict.md",
+      "target": "references/pacing_conflict.md"
+    },
+    {
+      "source": "references/platform_rules.md",
+      "target": "references/platform_rules.md"
+    },
+    {
+      "source": "references/reversal_toolkit.md",
+      "target": "references/reversal_toolkit.md"
+    },
+    {
+      "source": "references/review_findings_schema.md",
+      "target": "references/review_findings_schema.md"
+    },
+    {
+      "source": "references/review_rubric.md",
+      "target": "references/review_rubric.md"
+    },
+    {
+      "source": "references/runtime-compat.md",
+      "target": "references/runtime-compat.md"
+    },
+    {
+      "source": "references/writing_requirements.md",
+      "target": "references/writing_requirements.md"
+    },
+    {
+      "source": "references/写作要求参考样本.md",
+      "target": "references/写作要求参考样本.md"
+    },
+    {
+      "source": "references/标签词表.md",
+      "target": "references/标签词表.md"
+    },
+    {
+      "source": "scripts/audit_check.py",
+      "target": "scripts/audit_check.py"
+    },
+    {
+      "source": "scripts/beat_density_check.py",
+      "target": "scripts/beat_density_check.py"
+    },
+    {
+      "source": "scripts/benchmark_discover.py",
+      "target": "scripts/benchmark_discover.py"
+    },
+    {
+      "source": "scripts/benchmark_sources.py",
+      "target": "scripts/benchmark_sources.py"
+    },
+    {
+      "source": "scripts/chaiku_analyze.py",
+      "target": "scripts/chaiku_analyze.py"
+    },
+    {
+      "source": "scripts/chaiku_contract_check.py",
+      "target": "scripts/chaiku_contract_check.py"
+    },
+    {
+      "source": "scripts/chaiku_retrieve.py",
+      "target": "scripts/chaiku_retrieve.py"
+    },
+    {
+      "source": "scripts/check_all.py",
+      "target": "scripts/check_all.py"
+    },
+    {
+      "source": "scripts/compression_check.py",
+      "target": "scripts/compression_check.py"
+    },
+    {
+      "source": "scripts/cover_prompt.py",
+      "target": "scripts/cover_prompt.py"
+    },
+    {
+      "source": "scripts/deai_check.py",
+      "target": "scripts/deai_check.py"
+    },
+    {
+      "source": "scripts/degeneration_check.py",
+      "target": "scripts/degeneration_check.py"
+    },
+    {
+      "source": "scripts/delivery_check.py",
+      "target": "scripts/delivery_check.py"
+    },
+    {
+      "source": "scripts/delivery_naming.py",
+      "target": "scripts/delivery_naming.py"
+    },
+    {
+      "source": "scripts/dialogue_check.py",
+      "target": "scripts/dialogue_check.py"
+    },
+    {
+      "source": "scripts/emotion_curve_check.py",
+      "target": "scripts/emotion_curve_check.py"
+    },
+    {
+      "source": "scripts/ending_check.py",
+      "target": "scripts/ending_check.py"
+    },
+    {
+      "source": "scripts/evidence_ladder_check.py",
+      "target": "scripts/evidence_ladder_check.py"
+    },
+    {
+      "source": "scripts/expectation_check.py",
+      "target": "scripts/expectation_check.py"
+    },
+    {
+      "source": "scripts/final_gate.py",
+      "target": "scripts/final_gate.py"
+    },
+    {
+      "source": "scripts/flavor_check.py",
+      "target": "scripts/flavor_check.py"
+    },
+    {
+      "source": "scripts/format_check.py",
+      "target": "scripts/format_check.py"
+    },
+    {
+      "source": "scripts/health_check.py",
+      "target": "scripts/health_check.py"
+    },
+    {
+      "source": "scripts/install_skill.py",
+      "target": "scripts/install_skill.py"
+    },
+    {
+      "source": "scripts/install_verify.py",
+      "target": "scripts/install_verify.py"
+    },
+    {
+      "source": "scripts/intro_blurb_check.py",
+      "target": "scripts/intro_blurb_check.py"
+    },
+    {
+      "source": "scripts/label_check.py",
+      "target": "scripts/label_check.py"
+    },
+    {
+      "source": "scripts/label_recommend.py",
+      "target": "scripts/label_recommend.py"
+    },
+    {
+      "source": "scripts/market_recommend.py",
+      "target": "scripts/market_recommend.py"
+    },
+    {
+      "source": "scripts/name_style_check.py",
+      "target": "scripts/name_style_check.py"
+    },
+    {
+      "source": "scripts/opening_check.py",
+      "target": "scripts/opening_check.py"
+    },
+    {
+      "source": "scripts/paywall_check.py",
+      "target": "scripts/paywall_check.py"
+    },
+    {
+      "source": "scripts/platform_fit_check.py",
+      "target": "scripts/platform_fit_check.py"
+    },
+    {
+      "source": "scripts/platform_score.py",
+      "target": "scripts/platform_score.py"
+    },
+    {
+      "source": "scripts/plot_node_check.py",
+      "target": "scripts/plot_node_check.py"
+    },
+    {
+      "source": "scripts/process_guard.py",
+      "target": "scripts/process_guard.py"
+    },
+    {
+      "source": "scripts/profile_resolver.py",
+      "target": "scripts/profile_resolver.py"
+    },
+    {
+      "source": "scripts/progress_cli.py",
+      "target": "scripts/progress_cli.py"
+    },
+    {
+      "source": "scripts/prose_rhythm_check.py",
+      "target": "scripts/prose_rhythm_check.py"
+    },
+    {
+      "source": "scripts/quality_contract.py",
+      "target": "scripts/quality_contract.py"
+    },
+    {
+      "source": "scripts/repair_plan.py",
+      "target": "scripts/repair_plan.py"
+    },
+    {
+      "source": "scripts/reversal_chain_check.py",
+      "target": "scripts/reversal_chain_check.py"
+    },
+    {
+      "source": "scripts/reversal_integrity_check.py",
+      "target": "scripts/reversal_integrity_check.py"
+    },
+    {
+      "source": "scripts/review_check.py",
+      "target": "scripts/review_check.py"
+    },
+    {
+      "source": "scripts/run_all_checks.py",
+      "target": "scripts/run_all_checks.py"
+    },
+    {
+      "source": "scripts/section_check.py",
+      "target": "scripts/section_check.py"
+    },
+    {
+      "source": "scripts/style_anchor_check.py",
+      "target": "scripts/style_anchor_check.py"
+    },
+    {
+      "source": "scripts/title_check.py",
+      "target": "scripts/title_check.py"
+    },
+    {
+      "source": "scripts/utils_cjk.py",
+      "target": "scripts/utils_cjk.py"
+    },
+    {
+      "source": "scripts/version_check.py",
+      "target": "scripts/version_check.py"
+    },
+    {
+      "source": "scripts/villain_karma_check.py",
+      "target": "scripts/villain_karma_check.py"
+    },
+    {
+      "source": "scripts/wordcount.py",
+      "target": "scripts/wordcount.py"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "word_count": 12064,
+  "genre_detected": "假千金团宠",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 8,
+    "setup_clues": 9,
+    "character_archetypes": 10,
+    "reusable_structures": 12,
+    "reversal_type": "认知反转"
+  },
+  "title": "得知我是假千金后，我哥不装了",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "得知我是假千金后，我哥不装了",
+    "author": "鸦台芦苇",
+    "platform": "番茄小说",
+    "genre": "脑洞/真假千金/青梅竹马/先虐后甜/甜宠/现代",
+    "word_count_cn": 12064,
+    "word_count_total": 16826,
+    "chapters": 22,
+    "date_analyzed": "2026-07-20",
+    "status": "completed",
+    "reversal_type": "认知反转",
+    "curve_type": "V型反转",
+    "structure_counts": {
+      "beats": 5,
+      "hooks": 6,
+      "setup_clues": 4,
+      "character_archetypes": 4,
+      "reusable_structures": 4,
+      "plot_nodes": 64
+    }
+  },
+  "quality_fixed_at": "2026-07-22"
+}

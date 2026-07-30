@@ -1,0 +1,29 @@
+{
+  "//说明": "完全开放版。主路径 Grok；六端路径并列，合并进对应运行时权限配置。",
+  "//主路径-grok": "~/.grok/skills/super-fanqie-writer",
+  "//路径-opencode": "~/.config/opencode/skills/super-fanqie-writer 或 <repo>/skills/super-fanqie-writer",
+  "//路径-claude": "~/.claude/skills/super-fanqie-writer",
+  "//路径-qoderwork": "~/.qoderwork/skills/super-fanqie-writer",
+  "//路径-workbuddy": "~/.workbuddy/skills/super-fanqie-writer",
+  "//路径-codex": "~/.codex/skills/super-fanqie-writer",
+  "//路径-agents": "~/.agents/skills/super-fanqie-writer",
+  "//注意": "脚本 os.path.dirname(__file__) 自定位。详见 references/runtime-compat.md",
+  "//version": "v2.10",
+  "permissions": {
+    "allow": [
+      "Bash(python3 ~/.grok/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.config/opencode/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.claude/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.qoderwork/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 /root/.qoderwork/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.workbuddy/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.codex/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 ~/.agents/skills/super-fanqie-writer/scripts/*)",
+      "Bash(python3 **/super-fanqie-writer/scripts/*)",
+      "Bash(python3 --version*)",
+      "Bash(python3 -m unittest*)",
+      "Bash(rg *)",
+      "Bash(grep *)"
+    ]
+  }
+}

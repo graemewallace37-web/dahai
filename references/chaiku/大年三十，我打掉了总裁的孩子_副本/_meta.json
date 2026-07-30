@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "word_count": 13486,
+  "genre_detected": "婚恋背叛",
+  "created_at": "2026-07-22T08:32:13Z",
+  "stages_completed": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_stage_in_progress": null,
+  "structure_counts": {
+    "beats": 8,
+    "hooks": 12,
+    "setup_clues": 4,
+    "character_archetypes": 10,
+    "reusable_structures": 8,
+    "reversal_type": "身份反转"
+  },
+  "title": "大年三十，我打掉了总裁的孩子",
+  "source_note": "imported from WorkBuddy小说/拆文库; meta normalized to schema 2.0",
+  "source_meta_preserved": {
+    "title": "大年三十，我打掉了总裁的孩子",
+    "author": "雪域妖人",
+    "categories": [
+      "虐心婚恋",
+      "现代",
+      "家庭",
+      "豪门世家",
+      "豪门总裁"
+    ],
+    "word_count_approx": "约15000-18000字",
+    "chapter_count": 14,
+    "volume_count": 1,
+    "pov": "第一人称（女主林昭昭主视角）+ 少量第三人称（顾景之支线视角）",
+    "genre_tags": [
+      "短篇虐文",
+      "追妻火葬场",
+      "打脸逆袭",
+      "职场女强",
+      "豪门婚恋",
+      "先虐后爽",
+      "渣男回头"
+    ],
+    "platform": "番茄小说",
+    "ending": "HE（女主与男二夜宸在一起，渣男顾景之彻底失败）",
+    "protagonist": {
+      "name": "林昭昭",
+      "alias": "Perla（国际知名珠宝设计师）",
+      "traits": [
+        "坚韧",
+        "清醒",
+        "独立",
+        "有才华",
+        "不恋爱脑"
+      ],
+      "arc": "被净身出户的孕妇 → 打掉孩子重新开始 → 国际知名设计师 → 财富自由 → 收获真爱"
+    },
+    "male_leads": [
+      {
+        "name": "夜宸",
+        "role": "最终男主",
+        "traits": [
+          "温柔",
+          "霸道",
+          "深情",
+          "强势护妻"
+        ],
+        "identity": "PM&D公司老板、顾景之发小"
+      },
+      {
+        "name": "顾景之",
+        "role": "前夫/渣男",
+        "traits": [
+          "自私",
+          "优柔寡断",
+          "分不清恩情与爱情",
+          "追悔莫及"
+        ],
+        "identity": "顾氏集团总裁"
+      }
+    ]
+  },
+  "quality_fixed_at": "2026-07-22"
+}
